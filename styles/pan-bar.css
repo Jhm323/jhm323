@@ -1,0 +1,47 @@
+/* Sits just above the footer and spans the screen. */
+.pan-bar {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: calc(var(--footer-h, 56px) + 8px);
+  z-index: 19;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(251, 246, 233, 0.45);
+  box-shadow: inset 0 0 0 1px rgba(31, 42, 18, 0.12);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: height 0.2s ease, opacity 0.3s ease;
+}
+
+.pan-bar:hover,
+.pan-bar:focus-visible {
+  height: 14px;
+  outline: none;
+}
+
+.pan-bar:focus-visible {
+  box-shadow: 0 0 0 2px var(--lupine);
+}
+
+.pan-bar--hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pan-bar__thumb {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  min-width: 28px;
+  border-radius: var(--radius-pill);
+  background: rgba(31, 42, 18, 0.72);
+  cursor: grab;
+  touch-action: none;
+}
+
+.pan-bar__thumb:active {
+  cursor: grabbing;
+  background: var(--ink);
+}

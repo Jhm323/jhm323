@@ -1,0 +1,93 @@
+/* Opens on the left, below the header, so it never collides with the index. */
+.drawer {
+  position: fixed;
+  z-index: 30;
+  top: calc(var(--header-h, 120px) + 12px);
+  left: 12px;
+  bottom: calc(var(--footer-h, 56px) + 12px);
+  display: flex;
+  flex-direction: column;
+  width: min(440px, calc(100vw - 24px));
+  border-radius: var(--radius-panel);
+  background: var(--cream);
+  box-shadow: 0 30px 80px -20px rgba(31, 42, 18, 0.6);
+  transform: translateX(calc(-100% - 24px));
+  transition: transform 0.55s var(--ease-organic);
+}
+
+.drawer--open {
+  transform: translateX(0);
+}
+
+.drawer__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.5rem 1.5rem 1rem;
+  border-bottom: 1px solid var(--cream-deep);
+}
+
+.drawer__eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--goldfield-deep);
+}
+
+.drawer__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.drawer__close {
+  flex: none;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 0;
+  border-radius: 50%;
+  background: var(--cream-deep);
+  color: var(--ink);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.drawer__close:hover,
+.drawer__close:focus-visible {
+  background: var(--goldfield);
+  outline: none;
+}
+
+.drawer__content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.25rem 1.5rem 2rem;
+}
+
+@media (max-width: 560px) {
+  .drawer {
+    top: auto;
+    left: 8px;
+    right: 8px;
+    bottom: calc(var(--footer-h, 56px) + 8px);
+    width: auto;
+    height: calc(100dvh - var(--header-h, 120px) - var(--footer-h, 56px) - 16px);
+    transform: translateY(calc(100% + var(--footer-h, 56px) + 24px));
+  }
+
+  .drawer--open {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer {
+    transition: none;
+  }
+}

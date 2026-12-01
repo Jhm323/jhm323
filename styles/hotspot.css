@@ -1,0 +1,22 @@
+/* Invisible hit areas over links written in the field's pixels. */
+.hotspot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hotspot:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.hotspot:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9);
+}
