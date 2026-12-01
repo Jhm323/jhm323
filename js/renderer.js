@@ -55,21 +55,6 @@ export function createRenderer(canvas, grid, sections, camera) {
     [ctx, color.ctx, mask.ctx].forEach((c) => c.setTransform(dpr, 0, 0, dpr, 0, 0));
   }
 
-  // A soft shadow under the photo when it's smaller than the screen.
-  function drawFrameShadow(cam) {
-    const [x, y] = camera.toScreen(0, 0);
-    const w = grid.cols * cam.scale;
-    const h = grid.rows * cam.scale;
-    if (x <= 0 && y <= 0 && x + w >= cam.vw && y + h >= cam.vh) return;
-    ctx.save();
-    ctx.shadowColor = "rgba(16, 20, 10, 0.45)";
-    ctx.shadowBlur = 48;
-    ctx.shadowOffsetY = 12;
-    ctx.fillStyle = "#000";
-    ctx.fillRect(x, y, w, h);
-    ctx.restore();
-  }
-
   function drawPixels(target, cam, smooth) {
     const [x, y] = camera.toScreen(0, 0);
     target.imageSmoothingEnabled = smooth;
@@ -119,7 +104,6 @@ export function createRenderer(canvas, grid, sections, camera) {
     const cam = camera.state;
     const p = phases(camera.zoom());
     ctx.clearRect(0, 0, cam.vw, cam.vh);
-    drawFrameShadow(cam);
     if (p.morph < 0.02 || cam.scale < MIN_SHAPE_PX) {
       drawPixels(ctx, cam, false);
     } else {

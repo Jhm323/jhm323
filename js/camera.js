@@ -1,10 +1,6 @@
-import { clamp, lerp, easeInOutCubic } from "./math.js";
+import { clamp, lerp, easeInOutCubic, smoothstep } from "./math.js";
 
 const MAX_ZOOM = 14; // deepest zoom, relative to filling the screen
-// The home view shows the whole photo with a little room around it, but never
-// pulls back so far that a tall phone screen shows only a thin strip.
-const HOME_FIT = 0.78;
-const MAX_PULLBACK = 0.7;
 
 // Keeps the view on the photo. The view may reach past each edge by the space
 // the header or footer covers there (in cells), so edge content can sit in the open.
@@ -17,14 +13,17 @@ function clampAxis(center, half, size, before = 0, after = 0) {
 // Camera in field-cell coordinates: (x, y) is the view center, scale is px per cell.
 export function createCamera(cols, rows, onChange) {
   const cam = { x: cols / 2, y: rows / 2, scale: 1, minScale: 1, maxScale: 1, vw: 1, vh: 1 };
-  // Screen space covered by the header and footer; the photo frames itself between them.
+  // Screen space covered by the header and footer. The photo runs full bleed beneath
+  // them; once zoomed in, the view may reach past the photo's edges by this much so
+  // edge sections can sit in the open.
   const insets = { top: 0, bottom: 0 };
   let flight = null;
 
   function constrain() {
     cam.scale = clamp(cam.scale, cam.minScale, cam.maxScale);
     cam.x = clampAxis(cam.x, cam.vw / cam.scale / 2, cols);
-    cam.y = clampAxis(cam.y, cam.vh / cam.scale / 2, rows, insets.top / cam.scale, insets.bottom / cam.scale);
+    const reach = smoothstep(1, 1.6, cam.scale / cam.minScale) / cam.scale;
+    cam.y = clampAxis(cam.y, cam.vh / cam.scale / 2, rows, insets.top * reach, insets.bottom * reach);
   }
 
   function changed() {
@@ -35,10 +34,9 @@ export function createCamera(cols, rows, onChange) {
   function resize(vw, vh) {
     cam.vw = vw;
     cam.vh = vh;
-    const cover = Math.max(vw / cols, vh / rows);
-    const contain = Math.min(vw / cols, (vh - insets.top - insets.bottom) / rows);
-    cam.minScale = Math.max(contain * HOME_FIT, cover * MAX_PULLBACK);
-    cam.maxScale = cover * MAX_ZOOM;
+    // Full bleed: the whole view is always covered by the photo.
+    cam.minScale = Math.max(vw / cols, vh / rows);
+    cam.maxScale = cam.minScale * MAX_ZOOM;
     changed();
   }
 
@@ -82,8 +80,8 @@ export function createCamera(cols, rows, onChange) {
 
   const openHeight = () => cam.vh - insets.top - insets.bottom;
 
-  // The whole-photo view.
-  const homeView = () => ({ x: cols / 2, y: centeredY(rows / 2, cam.minScale), scale: cam.minScale });
+  // The whole-photo view, filling the window.
+  const homeView = () => ({ x: cols / 2, y: rows / 2, scale: cam.minScale });
 
   function flyTo(x, y, scale, duration = 1100) {
     const from = { x: cam.x, y: cam.y, scale: cam.scale };

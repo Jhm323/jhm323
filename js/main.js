@@ -129,7 +129,6 @@ async function init() {
   observeChrome($(".site-header"), $(".site-footer"), camera.setInsets);
   const home = camera.homeView();
   camera.flyTo(home.x, home.y, home.scale, 0);
-  $(".stage__glow").style.backgroundImage = `url("${grid.image.src}")`;
 
   invalidate = startLoop(camera, renderer, [
     (p) => links.update(p.reveal),
