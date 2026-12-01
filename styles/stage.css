@@ -23,17 +23,6 @@
   opacity: 1;
 }
 
-/* The photo's own colors, blurred into an ambient glow around the framed photo. */
-.stage__glow {
-  position: absolute;
-  inset: -12%;
-  background-color: var(--ink);
-  background-position: center;
-  background-size: cover;
-  filter: blur(48px) saturate(1.15) brightness(0.8);
-  transform: scale(1.1);
-}
-
 .stage__canvas {
   position: absolute;
   inset: 0;
