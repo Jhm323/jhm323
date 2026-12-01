@@ -99,7 +99,8 @@ async function init() {
   const actions = createActions({ camera, sections, details, drawer });
 
   const links = createLinkLayer($(".stage__layer"), sections, camera, actions.open);
-  const hint = createHint($(".site-header__hint"), landscape.hints);
+  $(".site-header__intro").textContent = landscape.intro;
+  const hint = createHint($(".site-footer__status"), landscape.hints);
   const panBar = createPanBar($(".pan-bar"), camera, grid.cols);
 
   renderScreenReaderContent($(".sr-content"), sections);

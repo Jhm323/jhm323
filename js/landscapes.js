@@ -13,9 +13,9 @@ const LANDSCAPES = {
       "work-more": KIND.grass,
       "tech-stack": KIND.stone,
     },
+    intro:
+      "Welcome to my site. Please enjoy; the information is in the texture; the information is in the colors, in the lake, the path, the stone.",
     hints: {
-      start:
-        "Welcome to my site. Please enjoy; the information is in the texture; the information is in the colors, in the lake, the path, the stone.",
       grown: "Ripples, terrace grass, paving stones, stacked walls, clouds",
     },
   },
@@ -29,8 +29,8 @@ const LANDSCAPES = {
       "work-more": KIND.goldfield,
       "tech-stack": KIND.grass,
     },
+    intro: "Everything I've built is hidden in this field. Zoom in, or tap the purple, the gold, the green.",
     hints: {
-      start: "Everything I've built is hidden in this field. Zoom in, or tap the purple, the gold, the green.",
       grown: "Purple flowers, gold sunbursts, grass, pebbles, clouds",
     },
   },
