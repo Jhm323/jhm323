@@ -12,6 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
+🎧 **Now playing:** [Both Sides Now](https://open.spotify.com/track/1pjATX7sbd6Y4jMVqIvzHk) by Joni Mitchell
 <!-- music:end -->
 
 #### My commit rhythm
