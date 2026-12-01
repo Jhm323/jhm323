@@ -6,7 +6,8 @@
   right: 0;
   z-index: 20;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  /* Side columns never shrink below their content, so nothing overlaps the nav. */
+  grid-template-columns: minmax(min-content, 1fr) auto minmax(min-content, 1fr);
   grid-template-areas: "identity nav index";
   align-items: center;
   gap: 0.75rem 1.5rem;
@@ -84,11 +85,15 @@
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  white-space: nowrap;
   color: var(--ink-soft);
 }
 
-.site-header__hint {
+/* The role line may wrap, but only between its two parts. */
+.site-header__role-part {
+  white-space: nowrap;
+}
+
+.site-header__intro {
   margin: 0;
   padding-left: 3.05rem;
   font-family: var(--font-display);
@@ -117,9 +122,9 @@
 }
 
 /* Medium screens: sections drop to their own row under the name. */
-@media (max-width: 1180px) {
+@media (max-width: 1320px) {
   .site-header {
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(min-content, 1fr) auto;
     grid-template-areas:
       "identity index"
       "nav nav";
@@ -140,7 +145,7 @@
   }
 
   .site-header__role,
-  .site-header__hint {
+  .site-header__intro {
     padding-left: 2.5rem;
   }
 
@@ -149,7 +154,7 @@
     letter-spacing: 0.1em;
   }
 
-  .site-header__hint {
+  .site-header__intro {
     font-size: 0.86rem;
   }
 }
