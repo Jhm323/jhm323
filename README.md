@@ -1,8 +1,8 @@
 ### Hi, I'm Holden 👋
 
-Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based tools with TypeScript, React, Node.js and PostgreSQL. I'm a percussionist at heart, and I think in patterns.
+Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based tools with TypeScript, React, Node.js and PostgreSQL. I started in self and team leadership through meditation and the National Outdoor Leadership School (NOLS), nurtured an interest in graphic communications, worked my first tech jobs in data-driven decision-making, and volunteered building websites. Now I'm full-stack. At heart I'm a percussionist, and that syncopation keeps me thinking in patterns.
 
-**Now:** Web Developer at World Racing Group, building the company dashboard, data pipelines and a points engine for DIRTcar Northeast.
+**Now:** Web Developer at World Racing Group, building the company dashboard, merch store, data pipelines and a points engine for DIRTcar Northeast.
 
 #### Currently building
 <!-- building:start -->
