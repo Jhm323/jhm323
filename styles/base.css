@@ -1,0 +1,37 @@
+:root {
+  --cream: #fbf6e9;
+  --cream-deep: #efe5cc;
+  --ink: #1f2a12;
+  --ink-soft: #4d5a3a;
+  --goldfield: #f2c912;
+  --goldfield-deep: #d98e04;
+  --lupine: #7b6fd6;
+  --lupine-soft: #e6e2fb;
+  --poppy: #f07a1a;
+  --grass: #5f7d2c;
+  --sky: #6fa8dc;
+
+  --font-display: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --font-body: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --radius-pill: 999px;
+  --radius-panel: 22px;
+  --shadow-soft: 0 18px 50px -18px rgba(31, 42, 18, 0.45);
+  --ease-organic: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.page {
+  margin: 0;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--sky);
+  color: var(--ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}

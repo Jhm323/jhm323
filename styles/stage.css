@@ -1,0 +1,62 @@
+.stage {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  overflow: clip;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+  outline: none;
+  opacity: 0;
+  transition: opacity 0.9s var(--ease-organic);
+}
+
+.stage:active {
+  cursor: grabbing;
+}
+
+.stage:focus-visible {
+  box-shadow: inset 0 0 0 3px var(--goldfield);
+}
+
+.stage--ready {
+  opacity: 1;
+}
+
+/* The photo's own colors, blurred into an ambient glow around the framed photo. */
+.stage__glow {
+  position: absolute;
+  inset: -12%;
+  background-color: var(--ink);
+  background-position: center;
+  background-size: cover;
+  filter: blur(48px) saturate(1.15) brightness(0.8);
+  transform: scale(1.1);
+}
+
+.stage__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.stage__layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.stage__error {
+  position: fixed;
+  inset: auto 0 45% 0;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: var(--cream);
+}
+
+.stage__error a {
+  color: inherit;
+}
