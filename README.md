@@ -6,7 +6,9 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 
 #### Currently building
 <!-- building:start -->
-_Updates automatically._
+- [real-estate-financial-planning](https://github.com/Jhm323/real-estate-financial-planning) _(updated yesterday)_
+- [swing-events](https://github.com/Jhm323/swing-events) _(updated 3 months ago)_
+- [Moore-Shirts](https://github.com/Jhm323/Moore-Shirts) _(updated 3 months ago)_
 <!-- building:end -->
 
 <!-- music:start -->
