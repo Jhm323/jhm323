@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Sabor de Guajira](https://open.spotify.com/track/6s2ObmQNP6trV21joVsUyt) by Bembeya Jazz National
+🎧 **Now playing:** [Music Is The Most High](https://open.spotify.com/track/6NiNlEwXqjurPTsVnJtRbr) by Groundation, Apple Gabriel, Don Carlos
 <!-- music:end -->
 
 #### My commit rhythm
