@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Sol \(YoSoyMatt Remix\)](https://open.spotify.com/track/1uTRUc5f1NUflr6htTEOdR) by Sinego, Pahua, YoSoyMatt
+🎧 **Now playing:** [Dreams - Remastered 2026](https://open.spotify.com/track/458JkK5eJhh4C4s6nTuz7g) by The Cranberries
 <!-- music:end -->
 
 #### My commit rhythm
