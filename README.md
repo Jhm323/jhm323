@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Comfortably Numb](https://open.spotify.com/track/5HNCy40Ni5BZJFw1TKzRsC) by Pink Floyd
+🎧 **Now playing:** [WOLF II](https://open.spotify.com/track/4hluCcGT9g8Gv3BIVMzkny) by Castle Rat
 <!-- music:end -->
 
 #### My commit rhythm
