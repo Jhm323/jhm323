@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dreams - Remastered 2026](https://open.spotify.com/track/458JkK5eJhh4C4s6nTuz7g) by The Cranberries
+🎧 **Now playing:** [Sweetie](https://open.spotify.com/track/78GkeNJsZMwdbPlSMOIho4) by Kokoroko
 <!-- music:end -->
 
 #### My commit rhythm
