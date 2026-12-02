@@ -16,9 +16,9 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- music:end -->
 
 #### My commit rhythm
-Written as a drum part: every note is a day, every beat is a week, and brighter notes mean more commits.
+Written as a drum part: each note is a day, each beat a week, and brighter notes indicate more commits.
 
-_Experimental: no four-limbed drummer could play this. It's what an octopus would play if it drummed my commit heat map._ 🐙
+_Experimental: no four-limbed drummer could play this(probably). It's what an octopus would play if it drummed my commit heat map._ 🐙
 
 <img src="assets/profile/commit-rhythm.svg" alt="My GitHub contributions written as a drum part on a percussion staff" width="720">
 
