@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [WOLF II](https://open.spotify.com/track/4hluCcGT9g8Gv3BIVMzkny) by Castle Rat
+🎧 **Now playing:** [Still Waiting](https://open.spotify.com/track/0ZxEovPQO5UxGT9G4Dggjl) by The Greyboy Allstars
 <!-- music:end -->
 
 #### My commit rhythm
