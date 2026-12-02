@@ -25,7 +25,7 @@ _Experimental: no four-limbed drummer could play this(probably). It's what an oc
 <details>
 <summary><strong>Tech</strong></summary>
 
-TypeScript · JavaScript · React · Next.js · Node.js · Express · PostgreSQL · MongoDB · MariaDB · Supabase · AWS (Lambda, SQS/SNS, DynamoDB, RDS) · Claude & OpenAI APIs · RAG
+TypeScript · JavaScript · React · Python · Next.js · Node.js · Express · PostgreSQL · MongoDB · MariaDB · Supabase · AWS (Lambda, SQS/SNS, DynamoDB, RDS) · Claude & OpenAI APIs · RAG
 </details>
 
 [Portfolio](https://jhm323.github.io/jhm323/) · [LinkedIn](https://www.linkedin.com/in/jholdenm/) · [Resume](https://drive.google.com/file/d/1F1sTa-pVEGQhBesWYsBdfo6o3c1uy0dy/preview)
