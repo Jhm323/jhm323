@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Happy](https://open.spotify.com/track/6CbcdeTQKj0qTaZTt0xkdk) by Ashanti
+🎧 **Now playing:** [Ready Set Loop](https://open.spotify.com/track/16XsN6Pb9KVvtD0yEdoeQE) by SBTRKT
 <!-- music:end -->
 
 #### My commit rhythm
