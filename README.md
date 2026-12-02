@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [A Couple Minutes](https://open.spotify.com/track/4cEuGH4VIE5DWNt65Xzpk3) by Jia\*
+🎧 **Now playing:** [Long Shot \(Kick De Bucket\)](https://open.spotify.com/track/1pIdjzeTD3qGjrPRPoeXAn) by The Pioneers
 <!-- music:end -->
 
 #### My commit rhythm
