@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dog Days Are Over](https://open.spotify.com/track/1YLJVmuzeM2YSUkCCaTNUB) by Florence + The Machine
+🎧 **Now playing:** [Tongo Barra](https://open.spotify.com/track/0OOPyxMDeHdoo2PptHHkC4) by Vieux Farka Touré, Khruangbin
 <!-- music:end -->
 
 #### My commit rhythm
