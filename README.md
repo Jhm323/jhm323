@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Hot Blooded](https://open.spotify.com/track/1CLZzeLWqdhz5IfR5vHy4u) by New Constellations
+🎧 **Now playing:** [Groovin'](https://open.spotify.com/track/3c2kMiSB86tVq1J4oULmvL) by The Young Rascals
 <!-- music:end -->
 
 #### My commit rhythm
