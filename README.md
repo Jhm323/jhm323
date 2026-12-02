@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Never Been a Captain](https://open.spotify.com/track/21l8pDviAeHZoeg0QfoB8f) by The Barr Brothers
+🎧 **Now playing:** [Easy](https://open.spotify.com/track/1JQ6Xm1JrvHfvAqhl5pwaA) by Commodores
 <!-- music:end -->
 
 #### My commit rhythm
