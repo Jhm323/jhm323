@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Music Is The Most High](https://open.spotify.com/track/6NiNlEwXqjurPTsVnJtRbr) by Groundation, Apple Gabriel, Don Carlos
+🎧 **Now playing:** [Sailing the Solar Flares](https://open.spotify.com/track/56ahkH80GMeXhe5dZWZLD1) by Dirtwire
 <!-- music:end -->
 
 #### My commit rhythm
