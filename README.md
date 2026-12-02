@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [That's What You Get](https://open.spotify.com/track/1JdKrFyoU05abww0Zv0ayQ) by Paramore
+🎧 **Now playing:** [Waterfalls](https://open.spotify.com/track/6qspW4YKycviDFjHBOaqUY) by TLC
 <!-- music:end -->
 
 #### My commit rhythm
