@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Santa Monica](https://open.spotify.com/track/37EJtTS7jT5WUyXGZzrwnI) by Everclear
+🎧 **Now playing:** [Happy](https://open.spotify.com/track/6CbcdeTQKj0qTaZTt0xkdk) by Ashanti
 <!-- music:end -->
 
 #### My commit rhythm
