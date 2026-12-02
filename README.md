@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Highwomen](https://open.spotify.com/track/0CTNLJMN9dMG4cl5qgsZSv) by The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires, Yola
+🎧 **Now playing:** [On Division St](https://open.spotify.com/track/0gUJlYlu4cV90iyV2gTUmr) by Nation of Language
 <!-- music:end -->
 
 #### My commit rhythm
