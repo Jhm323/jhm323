@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [\(Looking Through\) Rose Colored Glasses](https://open.spotify.com/track/336t4aqoOMtMMKIAVYqgWb) by Mikaela Davis, Madison Cunningham
+🎧 **Now playing:** [That's What You Get](https://open.spotify.com/track/1JdKrFyoU05abww0Zv0ayQ) by Paramore
 <!-- music:end -->
 
 #### My commit rhythm
