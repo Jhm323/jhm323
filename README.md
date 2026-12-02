@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dune](https://open.spotify.com/track/6e3shBPFwdnZCCYa36Zr25) by Slomosa
+🎧 **Now playing:** [Dog Days Are Over](https://open.spotify.com/track/1YLJVmuzeM2YSUkCCaTNUB) by Florence + The Machine
 <!-- music:end -->
 
 #### My commit rhythm
