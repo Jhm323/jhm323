@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Groovin'](https://open.spotify.com/track/3c2kMiSB86tVq1J4oULmvL) by The Young Rascals
+🎧 **Now playing:** [ocean eyes](https://open.spotify.com/track/7hDVYcQq6MxkdJGweuCtl9) by Billie Eilish
 <!-- music:end -->
 
 #### My commit rhythm
