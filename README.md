@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Fix You](https://open.spotify.com/track/7LVHVU3tWfcxj5aiPFEW4Q) by Coldplay
+🎧 **Now playing:** [Dune](https://open.spotify.com/track/6e3shBPFwdnZCCYa36Zr25) by Slomosa
 <!-- music:end -->
 
 #### My commit rhythm
