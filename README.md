@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Tongo Barra](https://open.spotify.com/track/0OOPyxMDeHdoo2PptHHkC4) by Vieux Farka Touré, Khruangbin
+🎧 **Now playing:** [Sol \(YoSoyMatt Remix\)](https://open.spotify.com/track/1uTRUc5f1NUflr6htTEOdR) by Sinego, Pahua, YoSoyMatt
 <!-- music:end -->
 
 #### My commit rhythm
