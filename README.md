@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ready Set Loop](https://open.spotify.com/track/16XsN6Pb9KVvtD0yEdoeQE) by SBTRKT
+🎧 **Now playing:** [Comfortably Numb](https://open.spotify.com/track/5HNCy40Ni5BZJFw1TKzRsC) by Pink Floyd
 <!-- music:end -->
 
 #### My commit rhythm
