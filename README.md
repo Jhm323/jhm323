@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Animal - Mark Ronson Remix](https://open.spotify.com/track/6yD2d2oAzIJFfbluXt6rty) by Miike Snow, Mark Ronson
+🎧 **Last played:** [Treat](https://open.spotify.com/track/3j1i9hs7I0zjuMpaS3Ej9P) by Santana
 <!-- music:end -->
 
 #### My commit rhythm
