@@ -1,14 +1,14 @@
 // Each weekday plays one voice. GitHub numbers weekdays Sunday = 0.
 // `position` counts half-steps up from the bottom staff line (0 = bottom line,
-// 8 = top line, 10 and 12 = the two ledger lines above the staff).
+// 8 = top line, 10 = the ledger line above), following standard drum notation.
 export const VOICES = [
   { weekday: 1, label: "Kick", position: 1, head: "note" },
   { weekday: 4, label: "Floor tom", position: 3, head: "note" },
   { weekday: 2, label: "Snare", position: 5, head: "note" },
-  { weekday: 5, label: "Rack tom", position: 7, head: "note" },
-  { weekday: 3, label: "Hi-hat", position: 9, head: "x", labelNudge: 4 },
-  { weekday: 6, label: "Ride", position: 10, head: "x", labelNudge: -4 },
-  { weekday: 0, label: "Crash", position: 12, head: "x" },
+  { weekday: 5, label: "Tom 1", position: 7, head: "note" },
+  { weekday: 6, label: "Ride", position: 8, head: "x" },
+  { weekday: 3, label: "Hi-hat", position: 9, head: "x" },
+  { weekday: 0, label: "Crash", position: 10, head: "x", ledger: true },
 ];
 
 export const VELOCITY_LEVELS = 4;

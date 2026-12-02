@@ -1,25 +1,30 @@
-// Geometry for a percussion staff: 5 lines plus 2 ledger lines above.
+// Geometry for a 5-line percussion staff. Positions count half-steps up from
+// the bottom line; a staff's `top` is the y of position 10 (the ledger line).
 export const STAFF = {
   margin: 24,
-  labelWidth: 78,
   clefWidth: 56,
-  step: 40,
+  step: 44,
   halfSpace: 7,
-  top: 92,
-  bottomPadding: 52,
+  mainTop: 92,
+  keyGap: 76,
+  keyColumn: 92,
+  bottomPadding: 46,
   linePositions: [0, 2, 4, 6, 8],
-  ledgerPositions: [10, 12],
   beatsPerBar: 4,
 };
 
-export const staffLeft = () => STAFF.margin + STAFF.labelWidth;
-export const notesLeft = () => staffLeft() + STAFF.clefWidth;
+export const positionY = (position, top) => top + (10 - position) * STAFF.halfSpace;
+export const staffBottom = (top) => positionY(0, top);
+
+export const notesLeft = () => STAFF.margin + STAFF.clefWidth;
 export const stepX = (step) => notesLeft() + step * STAFF.step + STAFF.step / 2;
-// Position 12 (the top ledger line) sits at STAFF.top.
-export const positionY = (position) => STAFF.top + (12 - position) * STAFF.halfSpace;
+export const staffRight = (steps) => notesLeft() + steps * STAFF.step + 12;
+
+export const keyTop = () => staffBottom(STAFF.mainTop) + STAFF.keyGap;
+export const keyX = (index) => STAFF.margin + index * STAFF.keyColumn + STAFF.keyColumn / 2;
 
 export function staffSize(steps) {
-  const width = notesLeft() + steps * STAFF.step + STAFF.margin + 8;
-  const height = positionY(0) + STAFF.bottomPadding;
+  const width = staffRight(steps) + STAFF.margin;
+  const height = staffBottom(keyTop()) + STAFF.bottomPadding + 24;
   return { width, height };
 }

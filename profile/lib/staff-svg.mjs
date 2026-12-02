@@ -1,111 +1,114 @@
 import { VOICES } from "./rhythm-grid.mjs";
-import { STAFF, staffLeft, notesLeft, stepX, positionY, staffSize } from "./staff-layout.mjs";
+import { STAFF, positionY, staffBottom, notesLeft, stepX, staffRight, keyTop, keyX, staffSize } from "./staff-layout.mjs";
+import { staffLines, notehead, stem, quarterRest, percussionClef } from "./notation.mjs";
 import { escapeXml } from "./svg.mjs";
 
-const COLORS = { panel: "#1c1b1f", line: "#57534c", ink: "#f4f1ea", text: "#bdb8ad", muted: "#6f6a62" };
+const COLORS = { panel: "#1c1b1f", line: "#6a655d", ink: "#f4f1ea", text: "#bdb8ad", muted: "#6f6a62" };
 // One color per bar, like the step groups on a drum machine.
 const BAR_COLORS = ["#e4572e", "#f3a712", "#f2dc8c", "#f4f1ea"];
 const LEVEL_OPACITY = [0, 0.45, 0.7, 0.88, 1];
 const SECONDS_PER_STEP = 0.25;
+const SECOND_OFFSET = 12;
 
-const staffRight = (steps) => notesLeft() + steps * STAFF.step;
-const hline = (x1, x2, y, className) => `<line x1="${x1}" x2="${x2}" y1="${y}" y2="${y}" class="${className}"/>`;
+const STYLE = `text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:${COLORS.text}}
+.title{font-size:15px;font-weight:700;letter-spacing:3px}.label{font-size:11px}
+.step{font-size:10px;fill:${COLORS.muted}}.caption{font-size:11px;fill:${COLORS.muted}}
+.time{font-size:20px;font-weight:700;fill:${COLORS.ink}}
+.staff{stroke:${COLORS.line};stroke-width:1.3;stroke-dasharray:7 5}
+.ledger{stroke:${COLORS.line};stroke-width:1.3}.bar{stroke:${COLORS.line};stroke-width:1.3}
+.rest{fill:none;stroke:${COLORS.muted};stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}`;
 
-function staffLines(steps) {
-  return STAFF.linePositions.map((p) => hline(staffLeft(), staffRight(steps), positionY(p), "staff")).join("");
-}
-
-function ledgerLines(steps) {
-  return STAFF.ledgerPositions.map((p) => hline(notesLeft(), staffRight(steps), positionY(p), "ledger")).join("");
-}
-
-function barLines(steps) {
-  const top = positionY(8);
-  const bottom = positionY(0);
-  const xs = [];
-  for (let step = STAFF.beatsPerBar; step < steps; step += STAFF.beatsPerBar) xs.push(notesLeft() + step * STAFF.step);
-  const inner = xs.map((x) => `<line x1="${x}" x2="${x}" y1="${top}" y2="${bottom}" class="bar"/>`);
+function barLines(steps, top) {
+  const y1 = positionY(8, top);
+  const y2 = staffBottom(top);
+  const line = (x) => `<line x1="${x}" x2="${x}" y1="${y1}" y2="${y2}" class="bar"/>`;
+  const lines = [];
+  for (let step = STAFF.beatsPerBar; step < steps; step += STAFF.beatsPerBar) lines.push(line(notesLeft() + step * STAFF.step));
   const end = staffRight(steps);
-  inner.push(`<line x1="${end - 5}" x2="${end - 5}" y1="${top}" y2="${bottom}" class="bar"/>`);
-  inner.push(`<rect x="${end - 3}" y="${top}" width="3" height="${bottom - top}" fill="${COLORS.line}"/>`);
-  return inner.join("");
+  lines.push(line(end - 5), `<rect x="${end - 3}" y="${y1}" width="3" height="${y2 - y1}" fill="${COLORS.line}"/>`);
+  return lines.join("");
 }
 
-function clefAndTime() {
-  const x = staffLeft() + 10;
-  const top = positionY(6);
-  const height = positionY(2) - top;
-  const clef = `<rect x="${x}" y="${top}" width="4" height="${height}" fill="${COLORS.ink}"/><rect x="${x + 9}" y="${top}" width="4" height="${height}" fill="${COLORS.ink}"/>`;
+function clefAndTime(top) {
+  const x = STAFF.margin + 6;
   const timeX = x + 34;
-  const time = `<text x="${timeX}" y="${positionY(4) - 2}" class="time" text-anchor="middle">4</text><text x="${timeX}" y="${positionY(0) - 2}" class="time" text-anchor="middle">4</text>`;
-  return clef + time;
+  return percussionClef(x, top, COLORS.ink) +
+    `<text x="${timeX}" y="${positionY(4, top) - 2}" class="time" text-anchor="middle">4</text>` +
+    `<text x="${timeX}" y="${positionY(0, top) - 2}" class="time" text-anchor="middle">4</text>`;
 }
 
-function voiceLabels() {
-  return VOICES.map((voice) =>
-    `<text x="${STAFF.margin}" y="${positionY(voice.position) + 4 + (voice.labelNudge ?? 0)}" class="label">${escapeXml(voice.label)}</text>`,
-  ).join("");
-}
-
-function notehead(voice, x, y, color, opacity) {
-  if (voice.head === "x") {
-    const r = 4.5;
-    return `<path d="M${x - r} ${y - r}L${x + r} ${y + r}M${x - r} ${y + r}L${x + r} ${y - r}" stroke="${color}" stroke-opacity="${opacity}" stroke-width="2.2" stroke-linecap="round"/>`;
-  }
-  return `<ellipse cx="${x}" cy="${y}" rx="6.2" ry="4.6" transform="rotate(-20 ${x} ${y})" fill="${color}" fill-opacity="${opacity}"/>`;
-}
-
-// A simple quarter-rest squiggle centered on the middle line.
-function quarterRest(x) {
-  const y = positionY(4);
-  return `<path d="M${x - 2} ${y - 12}L${x + 3} ${y - 5}L${x - 2} ${y + 1}L${x + 3} ${y + 7}C${x - 3} ${y + 5} ${x - 3} ${y + 11} ${x + 1} ${y + 13}" class="rest"/>`;
-}
-
-function columnNotes(grid, step) {
-  return VOICES.map((voice, row) => ({ voice, cell: grid.rows[row][step] })).filter(({ cell }) => cell.level > 0);
-}
-
-function renderColumn(grid, step) {
-  const notes = columnNotes(grid, step);
-  if (notes.length === 0) return quarterRest(stepX(step));
-  const x = stepX(step);
-  const color = BAR_COLORS[Math.floor(step / STAFF.beatsPerBar) % BAR_COLORS.length];
-  const ys = notes.map(({ voice }) => positionY(voice.position));
-  const stemX = x + 6;
-  const stem = `<line x1="${stemX}" x2="${stemX}" y1="${Math.max(...ys)}" y2="${Math.min(...ys) - 30}" stroke="${color}" stroke-width="1.6"/>`;
-  const heads = notes.map(({ voice, cell }) => {
-    const y = positionY(voice.position);
-    const title = `<title>${escapeXml(voice.label)}: ${cell.count} contributions</title>`;
-    return `<g>${title}${notehead(voice, x, y, color, LEVEL_OPACITY[cell.level])}</g>`;
+// Notes a step apart can't share a side of the stem, so every other one in a
+// run of seconds moves to the right, as in printed music.
+export function headOffsets(positions) {
+  let previous = null;
+  let shifted = false;
+  return positions.map((position) => {
+    shifted = previous !== null && position - previous === 1 && !shifted;
+    previous = position;
+    return shifted ? SECOND_OFFSET : 0;
   });
-  return stem + heads.join("");
 }
 
-function beatNumbers(steps) {
+function renderColumn(grid, step, top) {
+  const x = stepX(step);
+  const notes = VOICES.map((voice, row) => ({ voice, cell: grid.rows[row][step] })).filter(({ cell }) => cell.level > 0);
+  if (notes.length === 0) return quarterRest(x, top);
+  const color = BAR_COLORS[Math.floor(step / STAFF.beatsPerBar) % BAR_COLORS.length];
+  const ys = notes.map(({ voice }) => positionY(voice.position, top));
+  const xs = headOffsets(notes.map(({ voice }) => voice.position)).map((offset) => x + offset);
+  const heads = notes.map(({ voice, cell }, i) =>
+    `<g><title>${escapeXml(voice.label)}: ${cell.count} contributions</title>${notehead(voice, xs[i], ys[i], color, LEVEL_OPACITY[cell.level])}</g>`,
+  );
+  return stem(x, Math.max(...ys), Math.min(...ys), color) + heads.join("");
+}
+
+function beatNumbers(steps, top) {
+  const y = positionY(10, top) - 40;
   return Array.from({ length: steps }, (_, step) =>
-    `<text x="${stepX(step)}" y="${STAFF.top - 30}" class="step" text-anchor="middle">${step + 1}</text>`,
+    `<text x="${stepX(step)}" y="${y}" class="step" text-anchor="middle">${step + 1}</text>`,
   ).join("");
 }
 
-function playhead(steps) {
+function playhead(steps, top) {
   const xs = Array.from({ length: steps }, (_, step) => notesLeft() + step * STAFF.step).join(";");
-  const y = STAFF.top - 22;
-  const height = positionY(0) + 12 - y;
-  return `<rect y="${y}" width="${STAFF.step}" height="${height}" rx="6" fill="#ffffff" fill-opacity="0.08">` +
+  const y = positionY(10, top) - 52;
+  const height = staffBottom(top) + 12 - y;
+  return `<rect y="${y}" width="${STAFF.step}" height="${height}" rx="6" fill="#ffffff" fill-opacity="0.07">` +
     `<animate attributeName="x" values="${xs}" dur="${steps * SECONDS_PER_STEP}s" calcMode="discrete" repeatCount="indefinite"/></rect>`;
+}
+
+function mainStaff(grid) {
+  const top = STAFF.mainTop;
+  const columns = Array.from({ length: grid.steps }, (_, step) => renderColumn(grid, step, top)).join("");
+  return beatNumbers(grid.steps, top) + playhead(grid.steps, top) + staffLines(STAFF.margin, staffRight(grid.steps), top) +
+    barLines(grid.steps, top) + clefAndTime(top) + columns;
+}
+
+function key() {
+  const top = keyTop();
+  const right = keyX(VOICES.length - 1) + STAFF.keyColumn / 2;
+  const labelY = staffBottom(top) + 24;
+  const entries = VOICES.map((voice, i) => {
+    const x = keyX(i);
+    const y = positionY(voice.position, top);
+    return stem(x, y, y, COLORS.ink) + notehead(voice, x, y, COLORS.ink) +
+      `<text x="${x}" y="${labelY}" class="label" text-anchor="middle">${escapeXml(voice.label)}</text>`;
+  });
+  return `<text x="${STAFF.margin}" y="${positionY(10, top) - 38}" class="step">KEY</text>` +
+    staffLines(STAFF.margin, right, top) + entries.join("");
 }
 
 export function renderStaffSvg(grid, { title = "COMMIT RHYTHM" } = {}) {
   const { width, height } = staffSize(grid.steps);
   const caption = `last ${grid.steps} weeks · 1 beat = 1 week · ${grid.total} contributions`;
-  const columns = Array.from({ length: grid.steps }, (_, step) => renderColumn(grid, step)).join("");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="rhythm-title rhythm-desc">
 <title id="rhythm-title">${escapeXml(title)}</title>
 <desc id="rhythm-desc">GitHub contributions written as a drum part on a percussion staff: ${escapeXml(caption)}.</desc>
-<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:${COLORS.text}}.title{font-size:15px;font-weight:700;letter-spacing:3px}.label{font-size:11px}.step{font-size:10px;fill:${COLORS.muted}}.caption{font-size:11px;fill:${COLORS.muted}}.time{font-size:20px;font-weight:700;fill:${COLORS.ink}}.rest{fill:none;stroke:${COLORS.muted};stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.staff{stroke:${COLORS.line};stroke-width:1.2}.ledger{stroke:${COLORS.line};stroke-width:1;stroke-dasharray:3 5}.bar{stroke:${COLORS.line};stroke-width:1.2}</style>
+<style>${STYLE}</style>
 <rect width="${width}" height="${height}" rx="14" fill="${COLORS.panel}"/>
 <text x="${STAFF.margin}" y="30" class="title">${escapeXml(title)}</text>
-${beatNumbers(grid.steps)}${playhead(grid.steps)}${ledgerLines(grid.steps)}${staffLines(grid.steps)}${barLines(grid.steps)}${clefAndTime()}${voiceLabels()}${columns}
+${mainStaff(grid)}
+${key()}
 <text x="${STAFF.margin}" y="${height - 16}" class="caption">${escapeXml(caption)}</text>
 </svg>
 `;
