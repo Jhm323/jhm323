@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [ocean eyes](https://open.spotify.com/track/7hDVYcQq6MxkdJGweuCtl9) by Billie Eilish
+🎧 **Now playing:** [\(Looking Through\) Rose Colored Glasses](https://open.spotify.com/track/336t4aqoOMtMMKIAVYqgWb) by Mikaela Davis, Madison Cunningham
 <!-- music:end -->
 
 #### My commit rhythm
