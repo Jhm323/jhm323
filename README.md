@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Sailing the Solar Flares](https://open.spotify.com/track/56ahkH80GMeXhe5dZWZLD1) by Dirtwire
+🎧 **Now playing:** [Fix You](https://open.spotify.com/track/7LVHVU3tWfcxj5aiPFEW4Q) by Coldplay
 <!-- music:end -->
 
 #### My commit rhythm
