@@ -16,9 +16,9 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- music:end -->
 
 #### My commit rhythm
-Every pad is a day, every column is a week, and brighter pads mean more commits.
+Written as a drum part: every note is a day, every beat is a week, and brighter notes mean more commits.
 
-<img src="assets/profile/commit-rhythm.svg" alt="My GitHub contributions drawn as a drum-machine pattern" width="720">
+<img src="assets/profile/commit-rhythm.svg" alt="My GitHub contributions written as a drum part on a percussion staff" width="720">
 
 <details>
 <summary><strong>Tech</strong></summary>

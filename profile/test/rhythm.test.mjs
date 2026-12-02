@@ -1,21 +1,26 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { buildRhythmGrid, VOICES } from "../lib/rhythm-grid.mjs";
-import { renderRhythmSvg } from "../lib/rhythm-svg.mjs";
+import { renderStaffSvg } from "../lib/staff-svg.mjs";
 
 const week = (counts) => ({
   contributionDays: counts.map((count, weekday) => ({ weekday, contributionCount: count })),
 });
+const row = (grid, label) => grid.rows[VOICES.findIndex((v) => v.label === label)];
 
 test("keeps the last N weeks and maps weekdays to voices", () => {
   const weeks = [week([9, 9, 9, 9, 9, 9, 9]), week([0, 8, 0, 0, 0, 0, 2]), week([1, 0, 0, 0, 0, 0, 0])];
   const grid = buildRhythmGrid(weeks, 2);
   assert.equal(grid.steps, 2);
   assert.equal(grid.total, 11);
-  const kick = grid.rows[VOICES.findIndex((v) => v.label === "KICK")];
-  assert.deepEqual(kick.map((c) => c.level), [4, 0]);
-  const ride = grid.rows[VOICES.findIndex((v) => v.label === "RIDE")];
-  assert.deepEqual(ride.map((c) => c.count), [0, 1]);
+  assert.deepEqual(row(grid, "Kick").map((c) => c.level), [4, 0]);
+  assert.deepEqual(row(grid, "Crash").map((c) => c.count), [0, 1]);
+});
+
+test("places every voice on the staff, low drums to high cymbals", () => {
+  const positions = VOICES.map((v) => v.position);
+  assert.deepEqual(positions, [...positions].sort((a, b) => a - b));
+  assert.equal(new Set(VOICES.map((v) => v.weekday)).size, 7);
 });
 
 test("handles a week with missing days", () => {
@@ -24,16 +29,18 @@ test("handles a week with missing days", () => {
   assert.equal(grid.rows.flat().filter((c) => c.level > 0).length, 1);
 });
 
-test("renders a valid SVG with one pad per day and an animated playhead", () => {
-  const weeks = Array.from({ length: 20 }, (_, i) => week([0, i % 3, 2, 0, 5, 1, 0]));
-  const svg = renderRhythmSvg(buildRhythmGrid(weeks));
+test("renders a staff with 5 lines, 2 ledger lines, notes and rests", () => {
+  const weeks = Array.from({ length: 20 }, (_, i) => week(i % 5 === 0 ? [0, 0, 0, 0, 0, 0, 0] : [0, 3, 2, 0, 5, 1, 0]));
+  const svg = renderStaffSvg(buildRhythmGrid(weeks));
   assert.match(svg, /^<svg xmlns="http:\/\/www.w3.org\/2000\/svg"/);
-  assert.equal((svg.match(/fill="#2c2b31"/g) ?? []).length, 16 * 7);
+  assert.equal((svg.match(/class="staff"/g) ?? []).length, 5);
+  assert.equal((svg.match(/class="ledger"/g) ?? []).length, 2);
+  assert.ok((svg.match(/<ellipse/g) ?? []).length > 0);
+  assert.ok((svg.match(/class="rest"/g) ?? []).length >= 3);
   assert.match(svg, /<animate attributeName="x"/);
-  assert.match(svg, /last 16 weeks/);
 });
 
 test("escapes the title", () => {
-  const svg = renderRhythmSvg(buildRhythmGrid([week([1, 1, 1, 1, 1, 1, 1])]), { title: "a<b & c" });
+  const svg = renderStaffSvg(buildRhythmGrid([week([1, 1, 1, 1, 1, 1, 1])]), { title: "a<b & c" });
   assert.match(svg, /a&lt;b &amp; c/);
 });
