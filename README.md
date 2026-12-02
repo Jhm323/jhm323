@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Waterfalls](https://open.spotify.com/track/6qspW4YKycviDFjHBOaqUY) by TLC
+🎧 **Now playing:** [Santa Monica](https://open.spotify.com/track/37EJtTS7jT5WUyXGZzrwnI) by Everclear
 <!-- music:end -->
 
 #### My commit rhythm
