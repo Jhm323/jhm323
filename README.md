@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Fix You](https://open.spotify.com/track/7LVHVU3tWfcxj5aiPFEW4Q) by Coldplay
+🎧 **Now playing:** [Highwomen](https://open.spotify.com/track/0CTNLJMN9dMG4cl5qgsZSv) by The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires, Yola
 <!-- music:end -->
 
 #### My commit rhythm
