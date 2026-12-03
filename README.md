@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Can't Take My Eyes Off of You - \(I Love You Baby\)](https://open.spotify.com/track/2GFExyKXf9383tSRSrEHEt) by Ms. Lauryn Hill
+🎧 **Now playing:** [Ocean Breathes Salty](https://open.spotify.com/track/4ToYlykhwpW98KtMIGnWQK) by Modest Mouse
 <!-- music:end -->
 
 #### My commit rhythm
