@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Hanuman Chalisa](https://open.spotify.com/track/4zU9WvdU16bEbtnrsCoUsV) by Sonu Nigam
+🎧 **Now playing:** [Run The Jewels](https://open.spotify.com/track/2IX1xr68TvJIZLjJZErtIy) by Run The Jewels, El-P, Killer Mike
 <!-- music:end -->
 
 #### My commit rhythm
