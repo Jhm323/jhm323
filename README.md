@@ -7,7 +7,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 #### Currently building
 <!-- building:start -->
 - [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated today)_
-- [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated yesterday)_
+- [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 2 days ago)_
 - [real-estate-financial-planning](https://github.com/Jhm323/real-estate-financial-planning) _(updated 3 days ago)_
 <!-- building:end -->
 
