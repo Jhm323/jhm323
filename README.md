@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Lucky - GC Presents: Evergreen - Live](https://open.spotify.com/track/3mL6cKXELgwxXNz0545QhE) by Tish Hyman, Hokage Simon
+🎧 **Now playing:** [Exodus](https://open.spotify.com/track/1lRkDJ9hMuiE1GZOlbgkam) by Bob Marley & The Wailers
 <!-- music:end -->
 
 #### My commit rhythm
