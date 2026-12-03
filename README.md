@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Run The Jewels](https://open.spotify.com/track/2IX1xr68TvJIZLjJZErtIy) by Run The Jewels, El-P, Killer Mike
+🎧 **Now playing:** [Guess Who's Coming to Dinner](https://open.spotify.com/track/1P5POBnYVBVTapPkPWlU9e) by Black Uhuru
 <!-- music:end -->
 
 #### My commit rhythm
