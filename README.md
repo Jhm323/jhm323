@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Tom Sawyer](https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D) by Rush
+🎧 **Now playing:** [Lucky - GC Presents: Evergreen - Live](https://open.spotify.com/track/3mL6cKXELgwxXNz0545QhE) by Tish Hyman, Hokage Simon
 <!-- music:end -->
 
 #### My commit rhythm
