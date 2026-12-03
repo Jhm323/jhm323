@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Exodus](https://open.spotify.com/track/1lRkDJ9hMuiE1GZOlbgkam) by Bob Marley & The Wailers
+🎧 **Last played:** [Ba Ba Boom](https://open.spotify.com/track/2RvMpOxSYXbOrrlCATGbs2) by The Jamaicans
 <!-- music:end -->
 
 #### My commit rhythm
