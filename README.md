@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [A Million Years](https://open.spotify.com/track/6wlNUXxGgy8VLSYMn4JszD) by Alex Ebert
+🎧 **Last played:** [Sri Ram Chalisa](https://open.spotify.com/track/5XTDa7ZLkJqiXkDTyS2DOo) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
