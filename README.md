@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [On Division St](https://open.spotify.com/track/0gUJlYlu4cV90iyV2gTUmr) by Nation of Language
+🎧 **Now playing:** [Ma Durga](https://open.spotify.com/track/7sZgdFxNHanYWP1Gom0UEl) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
