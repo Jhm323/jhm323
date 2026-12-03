@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Sri Ram Chalisa](https://open.spotify.com/track/5XTDa7ZLkJqiXkDTyS2DOo) by Krishna Das
+🎧 **Last played:** [Morning Song](https://open.spotify.com/track/2Z8MwzQujtttCOk87WZLDu) by Josh Phillips Folk Festival
 <!-- music:end -->
 
 #### My commit rhythm
