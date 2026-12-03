@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ocean Breathes Salty](https://open.spotify.com/track/4ToYlykhwpW98KtMIGnWQK) by Modest Mouse
+🎧 **Last played:** [817 Oakland Avenue](https://open.spotify.com/track/6RNYy1woBsjaEzp1NfEaSH) by Charlie Parr
 <!-- music:end -->
 
 #### My commit rhythm
