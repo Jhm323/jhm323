@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Rhyme Dust](https://open.spotify.com/track/5mKiwDDrwG22qKKVL6JZqF) by MK, Dom Dolla
+🎧 **Now playing:** [Can't Take My Eyes Off of You - \(I Love You Baby\)](https://open.spotify.com/track/2GFExyKXf9383tSRSrEHEt) by Ms. Lauryn Hill
 <!-- music:end -->
 
 #### My commit rhythm
