@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Jai Sita Ram](https://open.spotify.com/track/6eEw4QH5IaGAZbVJHOhjQw) by MC YOGI
+🎧 **Now playing:** [Always On Time](https://open.spotify.com/track/39w4Xgs8FvY2SJmZsHKn2K) by Ja Rule, Ashanti
 <!-- music:end -->
 
 #### My commit rhythm
