@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Broken Bones](https://open.spotify.com/track/5mFUyOqJASg9Bk2QfwWMT7) by Anti-Flag
+🎧 **Now playing:** [Lucky - GC Presents: Evergreen - Live](https://open.spotify.com/track/3mL6cKXELgwxXNz0545QhE) by Tish Hyman, Hokage Simon
 <!-- music:end -->
 
 #### My commit rhythm
