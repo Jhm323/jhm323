@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Alghosa](https://open.spotify.com/track/2JYb3zf7W4KKD63ed7EMpH) by Jungle Kitchen, Tamara, Baptiste Sejourne, Shamanic Catharsis
+🎧 **Now playing:** [Nothing Else Matters \(Remastered\)](https://open.spotify.com/track/2CtemffYhT0DJWcT1XW047) by Metallica
 <!-- music:end -->
 
 #### My commit rhythm
