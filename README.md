@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Always On Time](https://open.spotify.com/track/39w4Xgs8FvY2SJmZsHKn2K) by Ja Rule, Ashanti
+🎧 **Now playing:** [Higher Ground](https://open.spotify.com/track/3mDoAC8R1miOQ6Ld1NkAYH) by UB40
 <!-- music:end -->
 
 #### My commit rhythm
