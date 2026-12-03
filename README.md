@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [First Day of My Life](https://open.spotify.com/track/0eBryM7ePQH3Klt3jz8xZd) by Bright Eyes
+🎧 **Last played:** [Tom Sawyer](https://open.spotify.com/track/3QZ7uX97s82HFYSmQUAN1D) by Rush
 <!-- music:end -->
 
 #### My commit rhythm
