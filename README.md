@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Guess Who's Coming to Dinner](https://open.spotify.com/track/1P5POBnYVBVTapPkPWlU9e) by Black Uhuru
+🎧 **Now playing:** [First Day of My Life](https://open.spotify.com/track/0eBryM7ePQH3Klt3jz8xZd) by Bright Eyes
 <!-- music:end -->
 
 #### My commit rhythm
