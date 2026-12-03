@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Morning Song](https://open.spotify.com/track/2Z8MwzQujtttCOk87WZLDu) by Josh Phillips Folk Festival
+🎧 **Now playing:** [Broken Bones](https://open.spotify.com/track/5mFUyOqJASg9Bk2QfwWMT7) by Anti-Flag
 <!-- music:end -->
 
 #### My commit rhythm
