@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [817 Oakland Avenue](https://open.spotify.com/track/6RNYy1woBsjaEzp1NfEaSH) by Charlie Parr
+🎧 **Now playing:** [Alghosa](https://open.spotify.com/track/2JYb3zf7W4KKD63ed7EMpH) by Jungle Kitchen, Tamara, Baptiste Sejourne, Shamanic Catharsis
 <!-- music:end -->
 
 #### My commit rhythm
