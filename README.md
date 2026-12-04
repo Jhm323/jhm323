@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Smoke Gets In Your Eyes](https://open.spotify.com/track/0S85zakgQAEnjrNPug9sqh) by Clifford Brown
+🎧 **Now playing:** [Stings](https://open.spotify.com/track/1NQr4oOuZuafrunWTs0Xdr) by Kamaal Williams
 <!-- music:end -->
 
 #### My commit rhythm
