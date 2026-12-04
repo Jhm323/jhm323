@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Hot Blooded](https://open.spotify.com/track/1CLZzeLWqdhz5IfR5vHy4u) by New Constellations
+🎧 **Now playing:** [Sleeping In - Remastered](https://open.spotify.com/track/0bWtmYrWat7IWlpx3rmuwc) by The Postal Service
 <!-- music:end -->
 
 #### My commit rhythm
