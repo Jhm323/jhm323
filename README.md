@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Yeah! \(feat. Lil Jon & Ludacris\)](https://open.spotify.com/track/5rb9QrpfcKFHM1EUbSIurX) by USHER, Lil Jon, Ludacris
+🎧 **Last played:** [Movement](https://open.spotify.com/track/1djzKW3eYLyzjjHXazEWWh) by Hozier
 <!-- music:end -->
 
 #### My commit rhythm
