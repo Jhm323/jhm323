@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Midnight Landing - from Midnight Landing](https://open.spotify.com/track/706nNlNppXMFCB9OIJhslg) by 10 Ft. Ganja Plant
+🎧 **Last played:** [Stings](https://open.spotify.com/track/1NQr4oOuZuafrunWTs0Xdr) by Kamaal Williams
 <!-- music:end -->
 
 #### My commit rhythm
