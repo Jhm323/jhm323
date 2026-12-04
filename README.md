@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Buffalo Soldier](https://open.spotify.com/track/7BfW1eoDh27W69nxsmRicb) by Bob Marley & The Wailers
+🎧 **Now playing:** [Lego Ring](https://open.spotify.com/track/2pcv2nqfX9zWYNm1iAfHKK) by Faye Webster, Lil Yachty
 <!-- music:end -->
 
 #### My commit rhythm
