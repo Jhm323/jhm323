@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Om Namo Bhagavate Vasudevaya](https://open.spotify.com/track/3SKEsZwjbeU6AhzSCNkYcm) by Krishna Das
+🎧 **Last played:** [Kashi Vishwanath Gange](https://open.spotify.com/track/6OVfXhkJPVxAKC93soVRa7) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
