@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ganesha Sharanam](https://open.spotify.com/track/2W0c1JAFUu0cYvOozUea9n) by Jai Uttal
+🎧 **Now playing:** [Gymnopedie №3](https://open.spotify.com/track/4XjaBZHhfItNovh8UxEGBB) by Erik Satie, FLUTIST
 <!-- music:end -->
 
 #### My commit rhythm
