@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Lego Ring](https://open.spotify.com/track/2pcv2nqfX9zWYNm1iAfHKK) by Faye Webster, Lil Yachty
+🎧 **Now playing:** [Yeah! \(feat. Lil Jon & Ludacris\)](https://open.spotify.com/track/5rb9QrpfcKFHM1EUbSIurX) by USHER, Lil Jon, Ludacris
 <!-- music:end -->
 
 #### My commit rhythm
