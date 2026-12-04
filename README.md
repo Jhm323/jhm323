@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Wounds of Love](https://open.spotify.com/track/6q1EmrOCHTMUtWVRKsrpkr) by Nation of Language
+🎧 **Now playing:** [Spooky, Scary Skeletons - Undead Tombstone Remix](https://open.spotify.com/track/1sUdq3kWa9dJXHu3eYOUll) by Andrew Gold
 <!-- music:end -->
 
 #### My commit rhythm
