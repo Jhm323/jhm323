@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Sleeping In - Remastered](https://open.spotify.com/track/0bWtmYrWat7IWlpx3rmuwc) by The Postal Service
+🎧 **Now playing:** [Buffalo Soldier](https://open.spotify.com/track/7BfW1eoDh27W69nxsmRicb) by Bob Marley & The Wailers
 <!-- music:end -->
 
 #### My commit rhythm
