@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Gymnopedie №3](https://open.spotify.com/track/4XjaBZHhfItNovh8UxEGBB) by Erik Satie, FLUTIST
+🎧 **Now playing:** [Hot Blooded](https://open.spotify.com/track/1CLZzeLWqdhz5IfR5vHy4u) by New Constellations
 <!-- music:end -->
 
 #### My commit rhythm
