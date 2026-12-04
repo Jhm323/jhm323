@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Spooky, Scary Skeletons - Undead Tombstone Remix](https://open.spotify.com/track/1sUdq3kWa9dJXHu3eYOUll) by Andrew Gold
+🎧 **Last played:** [Stings](https://open.spotify.com/track/1NQr4oOuZuafrunWTs0Xdr) by Kamaal Williams
 <!-- music:end -->
 
 #### My commit rhythm
