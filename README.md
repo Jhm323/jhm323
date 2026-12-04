@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Movement](https://open.spotify.com/track/1djzKW3eYLyzjjHXazEWWh) by Hozier
+🎧 **Now playing:** [Wounds of Love](https://open.spotify.com/track/6q1EmrOCHTMUtWVRKsrpkr) by Nation of Language
 <!-- music:end -->
 
 #### My commit rhythm
