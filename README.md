@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [CRYSTAL CAVE](https://open.spotify.com/track/7LoJnRnhWtXzVM6iCJAjZB) by Castle Rat
+🎧 **Now playing:** [All I Wanted](https://open.spotify.com/track/1Bv3h7Vc4AaYA2BcSM3rVd) by Paramore
 <!-- music:end -->
 
 #### My commit rhythm
