@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Hey Ma Durga \(Compassion\)](https://open.spotify.com/track/0pl8GnlvBnBkUifu17UhTy) by Sean Johnson & The Wild Lotus Band
+🎧 **Now playing:** [mahāmṛtyunjaya mantra](https://open.spotify.com/track/44bzWhCYUgvnfH7XnXDcBE) by Víctor Sakshin, edson fernando, Ana Gabriela
 <!-- music:end -->
 
 #### My commit rhythm
