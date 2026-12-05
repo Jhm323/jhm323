@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Koyangwuti](https://open.spotify.com/track/3ILMa634do75Fdv8rCl5lE) by Deya Dova
+🎧 **Last played:** [Om Namo Bhagavate Vasudevaya \(Live\)](https://open.spotify.com/track/4oMI51eYNlvcX6MkbuMBGd) by Radhika Das
 <!-- music:end -->
 
 #### My commit rhythm
