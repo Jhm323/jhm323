@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ring Song / Jaya Siya Ram](https://open.spotify.com/track/4PiHVLCOdlnHy4lTIvSBkJ) by Krishna Das
+🎧 **Now playing:** [Ganesha Sharanam](https://open.spotify.com/track/2W0c1JAFUu0cYvOozUea9n) by Jai Uttal
 <!-- music:end -->
 
 #### My commit rhythm
