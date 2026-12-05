@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Latch](https://open.spotify.com/track/51ODNNDZm21HU7wI7cccRr) by Disclosure, Sam Smith
+🎧 **Now playing:** [Feeling Sorry](https://open.spotify.com/track/2F9JloTNvfkIvwXJP0bZUO) by Paramore
 <!-- music:end -->
 
 #### My commit rhythm
