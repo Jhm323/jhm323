@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Stings](https://open.spotify.com/track/1NQr4oOuZuafrunWTs0Xdr) by Kamaal Williams
+🎧 **Now playing:** [Nina Chalisa](https://open.spotify.com/track/74BcW0aY8s1FSZWBEsKxsP) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
