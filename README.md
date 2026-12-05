@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Radha Rani](https://open.spotify.com/track/4fvaLgnyQ9ZiqPOWDbHWh6) by Jai Uttal
+🎧 **Now playing:** [CRYSTAL CAVE](https://open.spotify.com/track/7LoJnRnhWtXzVM6iCJAjZB) by Castle Rat
 <!-- music:end -->
 
 #### My commit rhythm
