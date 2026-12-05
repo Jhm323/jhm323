@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [mahāmṛtyunjaya mantra](https://open.spotify.com/track/44bzWhCYUgvnfH7XnXDcBE) by Víctor Sakshin, edson fernando, Ana Gabriela
+🎧 **Last played:** [Radha Rani](https://open.spotify.com/track/4fvaLgnyQ9ZiqPOWDbHWh6) by Jai Uttal
 <!-- music:end -->
 
 #### My commit rhythm
