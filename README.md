@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Rossa Palestina](https://open.spotify.com/track/0elMj7AzidwaaPFyaY01UW) by Umberto Fiora
+🎧 **Now playing:** [You Got Me](https://open.spotify.com/track/6izhoNubzIGFM29N33nJkC) by Generationals
 <!-- music:end -->
 
 #### My commit rhythm
