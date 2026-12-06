@@ -6,13 +6,13 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 
 #### Currently building
 <!-- building:start -->
-- [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 2 days ago)_
+- [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 3 days ago)_
 - [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 4 days ago)_
 - [real-estate-financial-planning](https://github.com/Jhm323/real-estate-financial-planning) _(updated 5 days ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [What About Flamingos?](https://open.spotify.com/track/57JTFo58tDp0o9Rb05h7xE) by Lake Street Dive
+🎧 **Last played:** [Never Gonna Be Alone \(HONNE Remix\)](https://open.spotify.com/track/3z9rfhgooezVTMBrRvNz0l) by Jacob Collier, John Mayer, Lizzy McAlpine, HONNE
 <!-- music:end -->
 
 #### My commit rhythm
