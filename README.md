@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Never Gonna Be Alone \(HONNE Remix\)](https://open.spotify.com/track/3z9rfhgooezVTMBrRvNz0l) by Jacob Collier, John Mayer, Lizzy McAlpine, HONNE
+🎧 **Now playing:** [Cartagena](https://open.spotify.com/track/0d9Ec1WjsdAqs2LmB3nk3o) by Reyna Tropical
 <!-- music:end -->
 
 #### My commit rhythm
