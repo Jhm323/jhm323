@@ -8,11 +8,11 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:start -->
 - [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 3 days ago)_
 - [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 4 days ago)_
-- [real-estate-financial-planning](https://github.com/Jhm323/real-estate-financial-planning) _(updated 5 days ago)_
+- [real-estate-financial-planning](https://github.com/Jhm323/real-estate-financial-planning) _(updated 6 days ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [You Got Me](https://open.spotify.com/track/6izhoNubzIGFM29N33nJkC) by Generationals
+🎧 **Now playing:** [Worship](https://open.spotify.com/track/0wEDbE7HCmrTPKxKCqKj7G) by Jon Batiste
 <!-- music:end -->
 
 #### My commit rhythm
