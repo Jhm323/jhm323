@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Rein Me In \(with Olivia Dean\)](https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV) by Sam Fender, Olivia Dean
+🎧 **Now playing:** [Postcards From Hell](https://open.spotify.com/track/72i7dwVrHdfDnr3qmINh5U) by The Wood Brothers
 <!-- music:end -->
 
 #### My commit rhythm
