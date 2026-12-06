@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Worship](https://open.spotify.com/track/0wEDbE7HCmrTPKxKCqKj7G) by Jon Batiste
+🎧 **Now playing:** [The Ways](https://open.spotify.com/track/241eW4BgwWL42dV0lfXvz3) by Thornato, Zongo Abongo
 <!-- music:end -->
 
 #### My commit rhythm
