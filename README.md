@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Funky Kingston](https://open.spotify.com/track/26WPI2aksB9XdqmeLfca5z) by Toots & The Maytals
+🎧 **Now playing:** [Die Young](https://open.spotify.com/track/1BRwuvjhkgezmv1gcI6lT6) by Sylvan Esso
 <!-- music:end -->
 
 #### My commit rhythm
