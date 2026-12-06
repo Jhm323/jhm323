@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Om Namo Bhagavate Vasudevaya \(Live\)](https://open.spotify.com/track/4oMI51eYNlvcX6MkbuMBGd) by Radhika Das
+🎧 **Now playing:** [Rein Me In \(with Olivia Dean\)](https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV) by Sam Fender, Olivia Dean
 <!-- music:end -->
 
 #### My commit rhythm
