@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Die Young](https://open.spotify.com/track/1BRwuvjhkgezmv1gcI6lT6) by Sylvan Esso
+🎧 **Now playing:** [Clean The House](https://open.spotify.com/track/1lFau9QnLnI8Db1K2uxeQ8) by Fat Freddy's Drop
 <!-- music:end -->
 
 #### My commit rhythm
