@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Cartagena](https://open.spotify.com/track/0d9Ec1WjsdAqs2LmB3nk3o) by Reyna Tropical
+🎧 **Now playing:** [Funky Kingston](https://open.spotify.com/track/26WPI2aksB9XdqmeLfca5z) by Toots & The Maytals
 <!-- music:end -->
 
 #### My commit rhythm
