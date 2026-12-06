@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Trying to Love You](https://open.spotify.com/track/4kJ0V9jYljXTK9sWcLFzYZ) by Sierra Ferrell
+🎧 **Now playing:** [What About Flamingos?](https://open.spotify.com/track/57JTFo58tDp0o9Rb05h7xE) by Lake Street Dive
 <!-- music:end -->
 
 #### My commit rhythm
