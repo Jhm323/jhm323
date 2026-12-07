@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [PATH OF MOSS](https://open.spotify.com/track/2N10wiCOHR7gLHe1ssb6cS) by Castle Rat
+🎧 **Now playing:** [WAIST](https://open.spotify.com/track/3ETeKkq3K4JnKUx0DXEsHS) by OMAH LAY
 <!-- music:end -->
 
 #### My commit rhythm
