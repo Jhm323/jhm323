@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Kainchi Hare Krishna](https://open.spotify.com/track/33RSw6eyKg64fKtKWu3fpu) by Krishna Das
+🎧 **Now playing:** [Om Namo Bhagavate Vasudevaya \(Live\)](https://open.spotify.com/track/4oMI51eYNlvcX6MkbuMBGd) by Radhika Das
 <!-- music:end -->
 
 #### My commit rhythm
