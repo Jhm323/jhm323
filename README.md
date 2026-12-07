@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Worship](https://open.spotify.com/track/0wEDbE7HCmrTPKxKCqKj7G) by Jon Batiste
+🎧 **Now playing:** [Kainchi Hare Krishna](https://open.spotify.com/track/33RSw6eyKg64fKtKWu3fpu) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
