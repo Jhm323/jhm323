@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [You Got Me](https://open.spotify.com/track/6izhoNubzIGFM29N33nJkC) by Generationals
+🎧 **Now playing:** [So in Love](https://open.spotify.com/track/7gmB6hVMsv0XbjfiTgpATI) by Curtis Mayfield
 <!-- music:end -->
 
 #### My commit rhythm
