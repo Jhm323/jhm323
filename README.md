@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Om Namah Shivaya](https://open.spotify.com/track/2LzxYuT94QgpVfs8gbVhkK) by Radhika Vekaria
+🎧 **Now playing:** [Nina Hanuman Chalisa](https://open.spotify.com/track/2CQ3dQz3MdKMdHb3EHavJO) by Nina Rao
 <!-- music:end -->
 
 #### My commit rhythm
