@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Quemada](https://open.spotify.com/track/3OHXR91bQ0sPVJCncIrp7o) by Yeahman, Orsso
+🎧 **Now playing:** [Blood Money](https://open.spotify.com/track/1ZdnLZoguvZj5T8apkvX6t) by 10 Ft. Ganja Plant
 <!-- music:end -->
 
 #### My commit rhythm
