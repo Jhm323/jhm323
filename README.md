@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ya Devi Sarvabhuteshu](https://open.spotify.com/track/09T1VrepvQFyoP54bn0DM9) by Nina Rao
+🎧 **Now playing:** [Jaya Radha](https://open.spotify.com/track/1STzdUEBAvwEGLr0ejzA81) by Jai Uttal
 <!-- music:end -->
 
 #### My commit rhythm
