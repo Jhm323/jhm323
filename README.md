@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Lead Me Home](https://open.spotify.com/track/64A1s4UbNdMlYSeyKnx8x9) by The California Honeydrops, Amethyst Starr
+🎧 **Now playing:** [Soñando](https://open.spotify.com/track/2RZV3XuDmPILKd0tRaRhoP) by Acid Coco
 <!-- music:end -->
 
 #### My commit rhythm
