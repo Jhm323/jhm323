@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Om Namo Bhagavate Vasudevaya \(Live\)](https://open.spotify.com/track/4oMI51eYNlvcX6MkbuMBGd) by Radhika Das
+🎧 **Now playing:** [Ya Devi Sarvabhuteshu](https://open.spotify.com/track/09T1VrepvQFyoP54bn0DM9) by Nina Rao
 <!-- music:end -->
 
 #### My commit rhythm
