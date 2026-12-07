@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Jaya Radha](https://open.spotify.com/track/1STzdUEBAvwEGLr0ejzA81) by Jai Uttal
+🎧 **Now playing:** [Gopi Gita](https://open.spotify.com/track/6B4S5vJlETAeyPbxq0jTS7) by Karnamrita Dasi
 <!-- music:end -->
 
 #### My commit rhythm
