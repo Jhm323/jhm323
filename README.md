@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Soñando](https://open.spotify.com/track/2RZV3XuDmPILKd0tRaRhoP) by Acid Coco
+🎧 **Last played:** [Soñando](https://open.spotify.com/track/2RZV3XuDmPILKd0tRaRhoP) by Acid Coco
 <!-- music:end -->
 
 #### My commit rhythm
