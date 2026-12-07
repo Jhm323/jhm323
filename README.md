@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [So in Love](https://open.spotify.com/track/7gmB6hVMsv0XbjfiTgpATI) by Curtis Mayfield
+🎧 **Now playing:** [Mes Couleurs](https://open.spotify.com/track/4lqJQCH8KjRk5ylg7KRliH) by Thornato, Bachan Kaur
 <!-- music:end -->
 
 #### My commit rhythm
