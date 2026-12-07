@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Tenement Yard](https://open.spotify.com/track/28auprp3b9yjwPYmUxFxkR) by Jacob Miller
+🎧 **Now playing:** [Quemada](https://open.spotify.com/track/3OHXR91bQ0sPVJCncIrp7o) by Yeahman, Orsso
 <!-- music:end -->
 
 #### My commit rhythm
