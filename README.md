@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [SIREN](https://open.spotify.com/track/0RP5sfBPpemUuD099XJ3jk) by Castle Rat
+🎧 **Now playing:** [Breakthrough](https://open.spotify.com/track/6A5Ql4flo9XNUZwNsTNPmm) by Fat Freddy's Drop
 <!-- music:end -->
 
 #### My commit rhythm
