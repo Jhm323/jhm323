@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Summer Breeze](https://open.spotify.com/track/26qYMjInV3Th2PpdIe8aw9) by Jackie Mittoo
+🎧 **Last played:** [Summer Breeze](https://open.spotify.com/track/26qYMjInV3Th2PpdIe8aw9) by Jackie Mittoo
 <!-- music:end -->
 
 #### My commit rhythm
