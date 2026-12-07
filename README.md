@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Nina Hanuman Chalisa](https://open.spotify.com/track/2CQ3dQz3MdKMdHb3EHavJO) by Nina Rao
+🎧 **Now playing:** [SIREN](https://open.spotify.com/track/0RP5sfBPpemUuD099XJ3jk) by Castle Rat
 <!-- music:end -->
 
 #### My commit rhythm
