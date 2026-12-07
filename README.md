@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [SERPENT](https://open.spotify.com/track/2exxYbmSxSkJzuGGgQlPJE) by Castle Rat
+🎧 **Last played:** [Khala My Friend](https://open.spotify.com/track/5xevas4P14kVmD4St0X3yy) by Amanaz
 <!-- music:end -->
 
 #### My commit rhythm
