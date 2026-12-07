@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Radha - Raman Kirtan](https://open.spotify.com/track/4IGnz0ra2kSB0CfzEoaWkm) by Vaiyasaki Das
+🎧 **Now playing:** [Om Namah Shivaya](https://open.spotify.com/track/2LzxYuT94QgpVfs8gbVhkK) by Radhika Vekaria
 <!-- music:end -->
 
 #### My commit rhythm
