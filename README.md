@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Mes Couleurs](https://open.spotify.com/track/4lqJQCH8KjRk5ylg7KRliH) by Thornato, Bachan Kaur
+🎧 **Now playing:** [Damage Gets Done \(feat. Brandi Carlile\)](https://open.spotify.com/track/2OLaeJRrRjFgLfTsccnzlM) by Hozier, Brandi Carlile
 <!-- music:end -->
 
 #### My commit rhythm
