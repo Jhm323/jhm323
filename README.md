@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Misery Business](https://open.spotify.com/track/3l9CW99AHtExIRV4hW2N5m) by Paramore
+🎧 **Now playing:** [SERPENT](https://open.spotify.com/track/2exxYbmSxSkJzuGGgQlPJE) by Castle Rat
 <!-- music:end -->
 
 #### My commit rhythm
