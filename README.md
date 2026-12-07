@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [\(I Can't Help\) Falling In Love With You](https://open.spotify.com/track/7ojJ4XvqBhBcteM0zjMebT) by UB40
+🎧 **Now playing:** [Misery Business](https://open.spotify.com/track/3l9CW99AHtExIRV4hW2N5m) by Paramore
 <!-- music:end -->
 
 #### My commit rhythm
