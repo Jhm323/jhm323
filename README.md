@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Mi Amor](https://open.spotify.com/track/0Dn0GLuG27D58KsJqHmjYr) by Hermanos Gutiérrez
+🎧 **Now playing:** [Colors](https://open.spotify.com/track/6d4FWjx72iuRWzn1HwywLK) by Black Pumas
 <!-- music:end -->
 
 #### My commit rhythm
