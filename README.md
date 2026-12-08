@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Shake Up The Place](https://open.spotify.com/track/3ZQlW40n7eQ7CZmZ9Vq1Kj) by 10 Ft. Ganja Plant
+🎧 **Now playing:** [La Danza del Espíritu](https://open.spotify.com/track/3ESybQIsPPSNpZlQKvbeUU) by Gaiteros de Pueblo Santo, El Hijo del Búho
 <!-- music:end -->
 
 #### My commit rhythm
