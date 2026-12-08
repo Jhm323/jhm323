@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Still into You](https://open.spotify.com/track/1yjY7rpaAQvKwpdUliHx0d) by Paramore
+🎧 **Now playing:** [Om Namo Bhagavate Vasudevaya](https://open.spotify.com/track/3SKEsZwjbeU6AhzSCNkYcm) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
