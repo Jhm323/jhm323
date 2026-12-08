@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Two Sevens Clash](https://open.spotify.com/track/4ueq6n73MAh23KMabKrpI0) by Culture
+🎧 **Now playing:** [Mercy](https://open.spotify.com/track/2LehHKubfBGPGza3pk3uIj) by 10 Ft. Ganja Plant
 <!-- music:end -->
 
 #### My commit rhythm
