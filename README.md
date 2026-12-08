@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Willow Tree \(live\)](https://open.spotify.com/track/78ZCtHklOQ4G9NHZsBKqbW) by Fat Freddy's Drop
+🎧 **Last played:** [Money In My Pocket](https://open.spotify.com/track/6JQ5lxEH8pUut8xPV2j4Gq) by Dennis Brown
 <!-- music:end -->
 
 #### My commit rhythm
