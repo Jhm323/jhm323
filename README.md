@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Cumbia la Magdalena](https://open.spotify.com/track/6jlIglBPnQ6JziwpEW9M8A) by Ocote Soul Sounds
+🎧 **Last played:** [Espantapájaros](https://open.spotify.com/track/0yPMfBBIFh9x9eX5jb6skw) by Pahua, La Perla
 <!-- music:end -->
 
 #### My commit rhythm
