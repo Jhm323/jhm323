@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Soul Rebel](https://open.spotify.com/track/4OvqTrWxOwHsxtu29C5zfV) by The Gladiators
+🎧 **Now playing:** [For The Love Of You](https://open.spotify.com/track/0KVcsckkAN51aVCFzwJzI3) by John Holt
 <!-- music:end -->
 
 #### My commit rhythm
