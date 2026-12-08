@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Pressure Drop](https://open.spotify.com/track/2EISedV2npKMtvygkykV2r) by Toots & The Maytals
+🎧 **Now playing:** [Two Sevens Clash](https://open.spotify.com/track/4ueq6n73MAh23KMabKrpI0) by Culture
 <!-- music:end -->
 
 #### My commit rhythm
