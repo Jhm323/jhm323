@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Don't Let Me Down](https://open.spotify.com/track/5KDG7WFQgsaB85q5eZjhcA) by Marcia Griffiths
+🎧 **Last played:** [Let Down](https://open.spotify.com/track/4aCsgwFhbZ8CmYAotK7W2B) by Easy Star All-Stars, Toots & The Maytals
 <!-- music:end -->
 
 #### My commit rhythm
