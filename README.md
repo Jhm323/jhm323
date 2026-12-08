@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Foe Tha Love of $](https://open.spotify.com/track/1muLq1kBLWIT3pmNC2xl0g) by Bone Thugs-N-Harmony, Eazy-E
+🎧 **Now playing:** [Home Maker](https://open.spotify.com/track/5vGZX134ZZktjCEYoDm462) by Sudan Archives
 <!-- music:end -->
 
 #### My commit rhythm
