@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Timbavati Bounce](https://open.spotify.com/track/6CKHtJYWaZHmFlSd5JBRiL) by Thornato, Zongo Abongo
+🎧 **Now playing:** [Soul Rebel](https://open.spotify.com/track/4OvqTrWxOwHsxtu29C5zfV) by The Gladiators
 <!-- music:end -->
 
 #### My commit rhythm
