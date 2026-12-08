@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Rainbow Serpent](https://open.spotify.com/track/1tTV6ArErHrYjSrjW1TTgr) by Xavier Rudd, The United Nations
+🎧 **Now playing:** [Foe Tha Love of $](https://open.spotify.com/track/1muLq1kBLWIT3pmNC2xl0g) by Bone Thugs-N-Harmony, Eazy-E
 <!-- music:end -->
 
 #### My commit rhythm
