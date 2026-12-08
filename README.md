@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [For The Love Of You](https://open.spotify.com/track/0KVcsckkAN51aVCFzwJzI3) by John Holt
+🎧 **Last played:** [4AM Hanuman Chalisa](https://open.spotify.com/track/6F6T1SXLvWpEd0tjFI9zWv) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
