@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [4AM Hanuman Chalisa](https://open.spotify.com/track/6F6T1SXLvWpEd0tjFI9zWv) by Krishna Das
+🎧 **Last played:** [Roady](https://open.spotify.com/track/36a34yPdO13HRIOD0lbC3S) by Fat Freddy's Drop
 <!-- music:end -->
 
 #### My commit rhythm
