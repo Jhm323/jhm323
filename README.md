@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Money In My Pocket](https://open.spotify.com/track/6JQ5lxEH8pUut8xPV2j4Gq) by Dennis Brown
+🎧 **Now playing:** [Mi Amor](https://open.spotify.com/track/0Dn0GLuG27D58KsJqHmjYr) by Hermanos Gutiérrez
 <!-- music:end -->
 
 #### My commit rhythm
