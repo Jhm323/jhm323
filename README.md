@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [La Danza del Espíritu](https://open.spotify.com/track/3ESybQIsPPSNpZlQKvbeUU) by Gaiteros de Pueblo Santo, El Hijo del Búho
+🎧 **Last played:** [Still into You](https://open.spotify.com/track/1yjY7rpaAQvKwpdUliHx0d) by Paramore
 <!-- music:end -->
 
 #### My commit rhythm
