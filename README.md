@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Mercy](https://open.spotify.com/track/2LehHKubfBGPGza3pk3uIj) by 10 Ft. Ganja Plant
+🎧 **Now playing:** [Willow Tree \(live\)](https://open.spotify.com/track/78ZCtHklOQ4G9NHZsBKqbW) by Fat Freddy's Drop
 <!-- music:end -->
 
 #### My commit rhythm
