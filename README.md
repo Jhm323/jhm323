@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Home Maker](https://open.spotify.com/track/5vGZX134ZZktjCEYoDm462) by Sudan Archives
+🎧 **Now playing:** [Cumbia la Magdalena](https://open.spotify.com/track/6jlIglBPnQ6JziwpEW9M8A) by Ocote Soul Sounds
 <!-- music:end -->
 
 #### My commit rhythm
