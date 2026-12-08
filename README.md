@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ganesha Sharanam](https://open.spotify.com/track/2W0c1JAFUu0cYvOozUea9n) by Jai Uttal
+🎧 **Now playing:** [SUN SONG](https://open.spotify.com/track/2WLfjYMmebzG02gDxyTjwe) by Castle Rat
 <!-- music:end -->
 
 #### My commit rhythm
