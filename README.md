@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Monkey Man](https://open.spotify.com/track/7xDi25m7Kcc9rPs7zMA2zN) by The Maytals
+🎧 **Now playing:** [Don't Let Me Down](https://open.spotify.com/track/5KDG7WFQgsaB85q5eZjhcA) by Marcia Griffiths
 <!-- music:end -->
 
 #### My commit rhythm
