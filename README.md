@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [SUN SONG](https://open.spotify.com/track/2WLfjYMmebzG02gDxyTjwe) by Castle Rat
+🎧 **Now playing:** [Shake Up The Place](https://open.spotify.com/track/3ZQlW40n7eQ7CZmZ9Vq1Kj) by 10 Ft. Ganja Plant
 <!-- music:end -->
 
 #### My commit rhythm
