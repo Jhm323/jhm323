@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Espantapájaros](https://open.spotify.com/track/0yPMfBBIFh9x9eX5jb6skw) by Pahua, La Perla
+🎧 **Now playing:** [Kashi Vishwanath Gange](https://open.spotify.com/track/6OVfXhkJPVxAKC93soVRa7) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
