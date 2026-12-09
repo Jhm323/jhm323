@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [We Could Be Sweet Lovers](https://open.spotify.com/track/6ayiWjgowOfrJFAQoB5EAX) by Bill Withers
+🎧 **Now playing:** [Directions](https://open.spotify.com/track/1NxbQrDNe1B0EWIBE2EfhO) by Nahko And Medicine For The People, JOSEPH
 <!-- music:end -->
 
 #### My commit rhythm
