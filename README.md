@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ocean of Ram Hanuman Chalisa](https://open.spotify.com/track/5JHi9v5e8daZVWtrzdvsYb) by Nina Rao, Krishna Das
+🎧 **Last played:** [Louie Louie](https://open.spotify.com/track/5mr06sJCVCREt98nzEUyIT) by Toots & The Maytals
 <!-- music:end -->
 
 #### My commit rhythm
