@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Farafina Mousso - Women's Anthem](https://open.spotify.com/track/2qUPs1ea5HjCxjJmLygSWc) by Lubiana
+🎧 **Now playing:** [Guided](https://open.spotify.com/track/3F8CvLOnCgKHuPf08MFXMF) by Lunar Halo
 <!-- music:end -->
 
 #### My commit rhythm
