@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Louie Louie](https://open.spotify.com/track/5mr06sJCVCREt98nzEUyIT) by Toots & The Maytals
+🎧 **Last played:** [Mountain Chalisa](https://open.spotify.com/track/3u7DXaSX9lWdcd5mkgHiVj) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
