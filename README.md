@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Water Song](https://open.spotify.com/track/3wXO7s3aMA0jf0q2m3RPrd) by Shylah Ray Sunshine
+🎧 **Last played:** [Farafina Mousso - Women's Anthem](https://open.spotify.com/track/2qUPs1ea5HjCxjJmLygSWc) by Lubiana
 <!-- music:end -->
 
 #### My commit rhythm
