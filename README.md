@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [GLORY](https://open.spotify.com/track/3Mme4W11WCnIgcHxSJ6wra) by FACESOUL
+🎧 **Now playing:** [MONARCH - ACOUSTIC](https://open.spotify.com/track/6XSz2is8bsNsJ6MiFRVnJE) by St. Finnikin
 <!-- music:end -->
 
 #### My commit rhythm
