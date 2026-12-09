@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ragha](https://open.spotify.com/track/35MfaywUDWBAWcVQkxGVpi) by Karnamrita Dasi
+🎧 **Now playing:** [GLORY](https://open.spotify.com/track/3Mme4W11WCnIgcHxSJ6wra) by FACESOUL
 <!-- music:end -->
 
 #### My commit rhythm
