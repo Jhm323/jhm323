@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Let Down](https://open.spotify.com/track/4aCsgwFhbZ8CmYAotK7W2B) by Easy Star All-Stars, Toots & The Maytals
+🎧 **Last played:** [Three Blind Mice](https://open.spotify.com/track/0dvTfVGNDCL4edFdE3m9W4) by Max Romeo
 <!-- music:end -->
 
 #### My commit rhythm
