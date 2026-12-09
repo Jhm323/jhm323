@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Three Blind Mice](https://open.spotify.com/track/0dvTfVGNDCL4edFdE3m9W4) by Max Romeo
+🎧 **Now playing:** [Ocean of Ram Hanuman Chalisa](https://open.spotify.com/track/5JHi9v5e8daZVWtrzdvsYb) by Nina Rao, Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
