@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Mountain Chalisa](https://open.spotify.com/track/3u7DXaSX9lWdcd5mkgHiVj) by Krishna Das
+🎧 **Now playing:** [Jardines](https://open.spotify.com/track/55Y0gGl9GkNWcEMSLIQwFE) by Chancha Via Circuito, Lido Pimienta
 <!-- music:end -->
 
 #### My commit rhythm
