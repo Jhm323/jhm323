@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Guided](https://open.spotify.com/track/3F8CvLOnCgKHuPf08MFXMF) by Lunar Halo
+🎧 **Now playing:** [In My Body](https://open.spotify.com/track/6ERTeTuArcZiYTHJCwKmsZ) by Bonnie Medicine
 <!-- music:end -->
 
 #### My commit rhythm
