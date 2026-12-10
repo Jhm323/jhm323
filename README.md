@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Directions](https://open.spotify.com/track/1NxbQrDNe1B0EWIBE2EfhO) by Nahko And Medicine For The People, JOSEPH
+🎧 **Now playing:** [Water Song](https://open.spotify.com/track/3wXO7s3aMA0jf0q2m3RPrd) by Shylah Ray Sunshine
 <!-- music:end -->
 
 #### My commit rhythm
