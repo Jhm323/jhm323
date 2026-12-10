@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Matumbayo](https://open.spotify.com/track/06xa62apcbuOyLqy9EujmX) by MARDELEVA
+🎧 **Now playing:** [Directions](https://open.spotify.com/track/1NxbQrDNe1B0EWIBE2EfhO) by Nahko And Medicine For The People, JOSEPH
 <!-- music:end -->
 
 #### My commit rhythm
