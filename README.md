@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Guided](https://open.spotify.com/track/3F8CvLOnCgKHuPf08MFXMF) by Lunar Halo
+🎧 **Now playing:** [Fade Into You](https://open.spotify.com/track/5oujHUTXxI2kFzLqPDf0Hu) by The Step Beats
 <!-- music:end -->
 
 #### My commit rhythm
