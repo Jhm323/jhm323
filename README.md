@@ -1,6 +1,6 @@
 ### Hi, I'm Holden 👋
 
-Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designing and now building data-based tools with TypeScript, React, Node.js and PostgreSQL. I started in self and team leadership through meditation and the National Outdoor Leadership School (NOLS), nurtured an interest in graphic communications, worked my first tech jobs in data-driven decision-making, and volunteered building websites. Now I'm full-stack. At heart I'm a percussionist, and that syncopation keeps me thinking in patterns.
+Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designing and now building data-based tools with TypeScript, React, Node.js and PostgreSQL. I majored in Appropriate Technology at ASU, nurtured an interest in graphic communications, worked my first tech jobs in International Closed Case Arbitration and Mediation data (say that 3 times fast)... and I volunteered building websites. Now I'm full-stack. At heart I'm a percussionist, and that syncopation keeps me thinking in patterns.
 
 **Now:** Web Developer at World Racing Group
 
