@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Green & Gold](https://open.spotify.com/track/4VPpZXXeZHfpzvHNaPjLcF) by Lianne La Havas
+🎧 **Now playing:** [Birth Of A River](https://open.spotify.com/track/5Ia2NSuBTCMfF1bNiwbaGS) by Fetsum
 <!-- music:end -->
 
 #### My commit rhythm
