@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [In My Body](https://open.spotify.com/track/6ERTeTuArcZiYTHJCwKmsZ) by Bonnie Medicine
+🎧 **Last played:** [Green & Gold](https://open.spotify.com/track/4VPpZXXeZHfpzvHNaPjLcF) by Lianne La Havas
 <!-- music:end -->
 
 #### My commit rhythm
