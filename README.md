@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Fade Into You](https://open.spotify.com/track/5oujHUTXxI2kFzLqPDf0Hu) by The Step Beats
+🎧 **Last played:** [Feel Like Jumping](https://open.spotify.com/track/52dZySntowwZK8W6RrmGk5) by Marcia Griffiths
 <!-- music:end -->
 
 #### My commit rhythm
