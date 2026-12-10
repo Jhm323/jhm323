@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Stalag 17](https://open.spotify.com/track/7CIl4SPgTqqm41gX8tvuf2) by Ansel Collins
+🎧 **Last played:** [Tinoda](https://open.spotify.com/track/4WYVISLQxvVwS2Lh6nDLjM) by Khoe Wa, LUIZA
 <!-- music:end -->
 
 #### My commit rhythm
