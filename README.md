@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Feel Like Jumping](https://open.spotify.com/track/52dZySntowwZK8W6RrmGk5) by Marcia Griffiths
+🎧 **Now playing:** [Draw Your Breaks](https://open.spotify.com/track/15nSviYel9KlCv3p6G0oHM) by Scotty
 <!-- music:end -->
 
 #### My commit rhythm
