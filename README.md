@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Birth Of A River](https://open.spotify.com/track/5Ia2NSuBTCMfF1bNiwbaGS) by Fetsum
+🎧 **Now playing:** [Matumbayo](https://open.spotify.com/track/06xa62apcbuOyLqy9EujmX) by MARDELEVA
 <!-- music:end -->
 
 #### My commit rhythm
