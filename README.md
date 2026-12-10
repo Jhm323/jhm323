@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Evergreen](https://open.spotify.com/track/4UuwnKoOKWYYnerZKZMtvD) by Yebba
+🎧 **Now playing:** [Guided](https://open.spotify.com/track/3F8CvLOnCgKHuPf08MFXMF) by Lunar Halo
 <!-- music:end -->
 
 #### My commit rhythm
