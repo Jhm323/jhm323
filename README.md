@@ -7,12 +7,12 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 #### Currently building
 <!-- building:start -->
 - [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 7 days ago)_
-- [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 8 days ago)_
+- [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 9 days ago)_
 - [real-estate-financial-planning](https://github.com/Jhm323/real-estate-financial-planning) _(updated 10 days ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Tinoda](https://open.spotify.com/track/4WYVISLQxvVwS2Lh6nDLjM) by Khoe Wa, LUIZA
+🎧 **Now playing:** [Midnight Marauders](https://open.spotify.com/track/1H61n8H0ldYMb2T7XalKMp) by Joe Dukie, DJ Fitchie
 <!-- music:end -->
 
 #### My commit rhythm
