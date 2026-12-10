@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Midnight Marauders](https://open.spotify.com/track/1H61n8H0ldYMb2T7XalKMp) by Joe Dukie, DJ Fitchie
+🎧 **Now playing:** [WOLF I](https://open.spotify.com/track/2t6VubGXp9tJ7FFIi03ppt) by Castle Rat
 <!-- music:end -->
 
 #### My commit rhythm
