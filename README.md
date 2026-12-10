@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years building data-based to
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ma Durga](https://open.spotify.com/track/7sZgdFxNHanYWP1Gom0UEl) by Krishna Das
+🎧 **Now playing:** [Monsoon](https://open.spotify.com/track/04G8U1rkNbiiLNsWo2doW2) by Amber Mark, Mia Mark
 <!-- music:end -->
 
 #### My commit rhythm
