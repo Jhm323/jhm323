@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Seven Nation Army](https://open.spotify.com/track/4hRYm8Ahspq7twh1ckPmxl) by The Dynamics
+🎧 **Now playing:** [Fade Into You](https://open.spotify.com/track/5oujHUTXxI2kFzLqPDf0Hu) by The Step Beats
 <!-- music:end -->
 
 #### My commit rhythm
