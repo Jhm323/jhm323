@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Jai Sita Ram](https://open.spotify.com/track/6eEw4QH5IaGAZbVJHOhjQw) by MC YOGI
+🎧 **Now playing:** [Papa Was a Rolling Stone](https://open.spotify.com/track/5n0WsaspK9ECkiBncJd4zR) by Sidney Crooks, George Agard, Jackie Robinson
 <!-- music:end -->
 
 #### My commit rhythm
