@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Alghosa](https://open.spotify.com/track/2JYb3zf7W4KKD63ed7EMpH) by Jungle Kitchen, Tamara, Baptiste Sejourne, Shamanic Catharsis
+🎧 **Now playing:** [Jai Sita Ram](https://open.spotify.com/track/6eEw4QH5IaGAZbVJHOhjQw) by MC YOGI
 <!-- music:end -->
 
 #### My commit rhythm
