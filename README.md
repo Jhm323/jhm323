@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Radhe Govinda](https://open.spotify.com/track/5DOiMQwO8JwvyUzRv2jw0R) by Radhika Das
+🎧 **Now playing:** [I'd Rather Go Blind](https://open.spotify.com/track/1kPBT8S2wJFNAyBMnGVZgL) by Etta James
 <!-- music:end -->
 
 #### My commit rhythm
