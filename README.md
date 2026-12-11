@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [I'd Rather Go Blind](https://open.spotify.com/track/1kPBT8S2wJFNAyBMnGVZgL) by Etta James
+🎧 **Now playing:** [You Got Me](https://open.spotify.com/track/6izhoNubzIGFM29N33nJkC) by Generationals
 <!-- music:end -->
 
 #### My commit rhythm
