@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Tchaikovsky: Swan Lake, Op. 20, Act 1: Introduction - No. 1, Scene. Allegro giusto](https://open.spotify.com/track/5tNUaNoIMdJcdHGj25a7gD) by Pyotr Ilyich Tchaikovsky, André Previn, London Symphony Orchestra
+🎧 **Last played:** [Raghupati Raghav Raja Ram Original](https://open.spotify.com/track/6jMSwRhPjiKIVHMbbdDJo8) by Kavita Raam
 <!-- music:end -->
 
 #### My commit rhythm
