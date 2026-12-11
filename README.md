@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ganesha Sharanam](https://open.spotify.com/track/2W0c1JAFUu0cYvOozUea9n) by Jai Uttal
+🎧 **Last played:** [Good Ole Chalisa](https://open.spotify.com/track/35iiaiPuz04ZIbUl3wGbBg) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
