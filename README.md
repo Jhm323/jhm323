@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Fade Into You](https://open.spotify.com/track/5oujHUTXxI2kFzLqPDf0Hu) by The Step Beats
+🎧 **Now playing:** [Ocean of Ram Hanuman Chalisa](https://open.spotify.com/track/5JHi9v5e8daZVWtrzdvsYb) by Nina Rao, Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
