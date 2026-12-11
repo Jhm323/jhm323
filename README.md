@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Don't You Want to Stay?](https://open.spotify.com/track/1bfivmkmX0CIQs5Djl2IM0) by Bill Withers
+🎧 **Now playing:** [Tchaikovsky: Swan Lake, Op. 20, Act 1: Introduction - No. 1, Scene. Allegro giusto](https://open.spotify.com/track/5tNUaNoIMdJcdHGj25a7gD) by Pyotr Ilyich Tchaikovsky, André Previn, London Symphony Orchestra
 <!-- music:end -->
 
 #### My commit rhythm
