@@ -19,7 +19,12 @@ function workSection(id, title, ids) {
     label: "Work",
     blocks: [
       { type: "title", text: title },
-      { type: "entries", items: ids.filter((i) => byId.has(i)).map((i) => projectEntry(byId.get(i))) },
+      {
+        type: "entries",
+        items: ids
+          .filter((i) => byId.has(i))
+          .map((i) => projectEntry(byId.get(i))),
+      },
     ],
   };
 }
@@ -50,9 +55,18 @@ const CURRENT = {
     {
       type: "entries",
       items: [
-        { title: "World Racing Group", text: "Company dashboard, data pipelines and the NE points engine." },
-        { title: "Spiritual nonprofit platform", text: "Hardening a global WordPress platform with custom code." },
-        { title: "Messages from the Magi", text: "53-card numerology oracle with an AI reading layer." },
+        {
+          title: "World Racing Group",
+          text: "Company dashboard, data pipelines and the NE points engine.",
+        },
+        {
+          title: "Spiritual nonprofit platform",
+          text: "Hardening a global WordPress platform with custom code.",
+        },
+        {
+          title: "Messages from the Magi",
+          text: "53-card numerology oracle with an AI reading layer.",
+        },
         {
           title: "Real Estate + Financial Planning",
           text: "Every alert in one place, checked against what you can afford.",
@@ -71,11 +85,23 @@ const TECH_STACK = {
     {
       type: "entries",
       items: [
-        { title: "Languages", text: "TypeScript · JavaScript · Python · PHP · SQL" },
-        { title: "Frontend", text: "React · Next.js · TanStack Query · Tailwind" },
-        { title: "Backend", text: "Node · Express · REST · GraphQL · JWT · Meteor" },
+        {
+          title: "Languages",
+          text: "TypeScript · JavaScript · Python · PHP · SQL",
+        },
+        {
+          title: "Frontend",
+          text: "React · Next.js · TanStack Query · Tailwind",
+        },
+        {
+          title: "Backend",
+          text: "Node · Express · REST · GraphQL · JWT · Meteor",
+        },
         { title: "Data", text: "PostgreSQL · MongoDB · MariaDB · Supabase" },
-        { title: "Cloud", text: "AWS Lambda · DynamoDB · SNS/SQS · Vercel · CI/CD" },
+        {
+          title: "Cloud",
+          text: "AWS Lambda · DynamoDB · SNS/SQS · Vercel · CI/CD",
+        },
         { title: "AI", text: "Claude API · OpenAI · RAG · Groq · Llama 3.3" },
       ],
     },
@@ -84,7 +110,10 @@ const TECH_STACK = {
 
 export const CONTACT_LINKS = [
   ["Email", "mailto:james.holden.moore@gmail.com"],
-  ["Resume", "https://drive.google.com/file/d/1F1sTa-pVEGQhBesWYsBdfo6o3c1uy0dy/view"],
+  [
+    "Resume",
+    "https://drive.google.com/file/d/1F1sTa-pVEGQhBesWYsBdfo6o3c1uy0dy/view?usp=sharing",
+  ],
   ["LinkedIn", "https://www.linkedin.com/in/jholdenm"],
   ["GitHub", "https://github.com/jhm323"],
 ];
@@ -94,7 +123,10 @@ const GREETINGS = {
   label: "Greetings",
   blocks: [
     { type: "title", text: "Let's build something" },
-    { type: "text", text: "Open to full-stack roles, freelance builds and collaborations where execution matters." },
+    {
+      type: "text",
+      text: "Open to full-stack roles, freelance builds and collaborations where execution matters.",
+    },
     { type: "meta", text: "james.holden.moore@gmail.com" },
     { type: "links", links: CONTACT_LINKS },
   ],
