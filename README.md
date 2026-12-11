@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [You Got Me](https://open.spotify.com/track/6izhoNubzIGFM29N33nJkC) by Generationals
+🎧 **Now playing:** [Don't You Want to Stay?](https://open.spotify.com/track/1bfivmkmX0CIQs5Djl2IM0) by Bill Withers
 <!-- music:end -->
 
 #### My commit rhythm
