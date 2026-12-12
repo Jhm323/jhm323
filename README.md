@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Earth Breath](https://open.spotify.com/track/63S0g1NOuVCQuWjtyCOHyf) by BLOOM
+🎧 **Now playing:** [The Staunton Lick](https://open.spotify.com/track/2sjmitOYix0e0FXAR5Cvvc) by Lemon Jelly
 <!-- music:end -->
 
 #### My commit rhythm
