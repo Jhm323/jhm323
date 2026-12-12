@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ghetto Cowboy](https://open.spotify.com/track/3PYtlkObLFZ2SaFjS4TyJR) by Bone Thugs-N-Harmony
+🎧 **Now playing:** [Radio Ga Ga](https://open.spotify.com/track/6N717o83wbmahFGUqkjQj7) by Queen
 <!-- music:end -->
 
 #### My commit rhythm
