@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [The Staunton Lick](https://open.spotify.com/track/2sjmitOYix0e0FXAR5Cvvc) by Lemon Jelly
+🎧 **Last played:** [Steppin' Out](https://open.spotify.com/track/1pWy7HdCGYXjaGYwrPcD7I) by Steel Pulse
 <!-- music:end -->
 
 #### My commit rhythm
