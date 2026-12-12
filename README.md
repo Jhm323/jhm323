@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Bernie's Chalisa](https://open.spotify.com/track/6dr3eFiOUacmpqVeC8BvQg) by Krishna Das
+🎧 **Now playing:** [Ghetto Cowboy](https://open.spotify.com/track/3PYtlkObLFZ2SaFjS4TyJR) by Bone Thugs-N-Harmony
 <!-- music:end -->
 
 #### My commit rhythm
