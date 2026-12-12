@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [I'm Her Daddy](https://open.spotify.com/track/4Z5C9LDf5S5pWFAoPWN4ej) by Bill Withers
+🎧 **Now playing:** [Deadcrush](https://open.spotify.com/track/7gn0MfkV4ZuMkqbPlmhIlx) by alt-J
 <!-- music:end -->
 
 #### My commit rhythm
