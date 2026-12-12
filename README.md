@@ -6,7 +6,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 
 #### Currently building
 <!-- building:start -->
-- [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated today)_
+- [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated yesterday)_
 - [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 9 days ago)_
 - [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 10 days ago)_
 <!-- building:end -->
