@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Hallelujah Chalisa](https://open.spotify.com/track/45MbQM49t5SGFfHijjny3B) by Krishna Das
+🎧 **Now playing:** [Bernie's Chalisa](https://open.spotify.com/track/6dr3eFiOUacmpqVeC8BvQg) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
