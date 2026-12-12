@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Pressure Drop](https://open.spotify.com/track/2EISedV2npKMtvygkykV2r) by Toots & The Maytals
+🎧 **Now playing:** [Cartagena](https://open.spotify.com/track/0d9Ec1WjsdAqs2LmB3nk3o) by Reyna Tropical
 <!-- music:end -->
 
 #### My commit rhythm
