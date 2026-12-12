@@ -7,12 +7,12 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 #### Currently building
 <!-- building:start -->
 - [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated today)_
-- [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 8 days ago)_
+- [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 9 days ago)_
 - [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 10 days ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Kashi Vishwanath Gange](https://open.spotify.com/track/6OVfXhkJPVxAKC93soVRa7) by Krishna Das
+🎧 **Now playing:** [Hallelujah Chalisa](https://open.spotify.com/track/45MbQM49t5SGFfHijjny3B) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
