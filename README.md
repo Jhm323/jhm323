@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Deadcrush](https://open.spotify.com/track/7gn0MfkV4ZuMkqbPlmhIlx) by alt-J
+🎧 **Now playing:** [Big Country](https://open.spotify.com/track/22Ff1mPDh7MP3BQsZQT1Vj) by Béla Fleck and the Flecktones
 <!-- music:end -->
 
 #### My commit rhythm
