@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Quimbara](https://open.spotify.com/track/1CkuZ3qvhxfMv7y0Nt0sV5) by Celia Cruz, Willie Colón, Johnny Pacheco Y Su Charanga
+🎧 **Now playing:** [Worship](https://open.spotify.com/track/0wEDbE7HCmrTPKxKCqKj7G) by Jon Batiste
 <!-- music:end -->
 
 #### My commit rhythm
