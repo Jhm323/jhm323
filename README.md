@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [No Shortcuts](https://open.spotify.com/track/1EcwdCSexFO3GleTI9VEDT) by Heather Maloney, Darlingside
+🎧 **Now playing:** [Rein Me In \(with Olivia Dean\)](https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV) by Sam Fender, Olivia Dean
 <!-- music:end -->
 
 #### My commit rhythm
