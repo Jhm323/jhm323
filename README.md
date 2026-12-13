@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Motions - Far Out Version](https://open.spotify.com/track/3An6qpudDbeAHGDyFUVrUB) by Liz Cooper, The Stampede
+🎧 **Last played:** [Today - 2011 Remaster](https://open.spotify.com/track/0u5aO1GYsIhAWCPuXdwnak) by The Smashing Pumpkins
 <!-- music:end -->
 
 #### My commit rhythm
