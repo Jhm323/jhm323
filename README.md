@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Hypersonic Super-Asterid](https://open.spotify.com/track/0bW8Xlp9jt0vUZ8YK4lTD9) by Mandrake Handshake
+🎧 **Now playing:** [A Storm of Wings](https://open.spotify.com/track/3i9SkIi96ohsFgoYdWu7kC) by SLIFT
 <!-- music:end -->
 
 #### My commit rhythm
