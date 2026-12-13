@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Cartagena](https://open.spotify.com/track/0d9Ec1WjsdAqs2LmB3nk3o) by Reyna Tropical
+🎧 **Now playing:** [Symmetry Dripper](https://open.spotify.com/track/7k0Aa6K22ILZEYCRlU3pUm) by Earth Tongue
 <!-- music:end -->
 
 #### My commit rhythm
