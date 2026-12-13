@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Today - 2011 Remaster](https://open.spotify.com/track/0u5aO1GYsIhAWCPuXdwnak) by The Smashing Pumpkins
+🎧 **Now playing:** [Waterfalls](https://open.spotify.com/track/6qspW4YKycviDFjHBOaqUY) by TLC
 <!-- music:end -->
 
 #### My commit rhythm
