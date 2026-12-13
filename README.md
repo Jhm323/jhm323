@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Waterfalls](https://open.spotify.com/track/6qspW4YKycviDFjHBOaqUY) by TLC
+🎧 **Now playing:** [Volunteered Slavery](https://open.spotify.com/track/43lqAj6cSXyqp3GE4NuDb6) by The Derek Trucks Band
 <!-- music:end -->
 
 #### My commit rhythm
