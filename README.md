@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [A Storm of Wings](https://open.spotify.com/track/3i9SkIi96ohsFgoYdWu7kC) by SLIFT
+🎧 **Last played:** [Lightweight](https://open.spotify.com/track/1TYWOu2RZffekPWU1IpiFn) by Ambrose Kenny-Smith, ORB
 <!-- music:end -->
 
 #### My commit rhythm
