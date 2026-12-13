@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Below The Bassline](https://open.spotify.com/track/0nb0ZoKd6MmTKtkMWL6yzw) by Ernest Ranglin
+🎧 **Now playing:** [Shape Of My Heart - My Songs Version](https://open.spotify.com/track/6b7oNUj0gjn5GICYZG85TZ) by Sting
 <!-- music:end -->
 
 #### My commit rhythm
