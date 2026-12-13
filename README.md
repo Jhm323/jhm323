@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Let Down](https://open.spotify.com/track/4aCsgwFhbZ8CmYAotK7W2B) by Easy Star All-Stars, Toots & The Maytals
+🎧 **Now playing:** [1922 Blues](https://open.spotify.com/track/01lzwzS2jZFsBcO9n4lr4M) by Charlie Parr
 <!-- music:end -->
 
 #### My commit rhythm
