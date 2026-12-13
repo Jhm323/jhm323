@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Shape Of My Heart - My Songs Version](https://open.spotify.com/track/6b7oNUj0gjn5GICYZG85TZ) by Sting
+🎧 **Last played:** [No Shortcuts](https://open.spotify.com/track/1EcwdCSexFO3GleTI9VEDT) by Heather Maloney, Darlingside
 <!-- music:end -->
 
 #### My commit rhythm
