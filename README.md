@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Lightweight](https://open.spotify.com/track/1TYWOu2RZffekPWU1IpiFn) by Ambrose Kenny-Smith, ORB
+🎧 **Now playing:** [Midnight Marauders](https://open.spotify.com/track/1H61n8H0ldYMb2T7XalKMp) by Joe Dukie, DJ Fitchie
 <!-- music:end -->
 
 #### My commit rhythm
