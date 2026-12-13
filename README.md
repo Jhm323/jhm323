@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dance to the Grave](https://open.spotify.com/track/2yRjLUNA9oOvI0IkPGikmV) by Green Lung
+🎧 **Now playing:** [Lovely Day](https://open.spotify.com/track/4OxtqhSBnOsgGc1yfYAfOn) by alt-J
 <!-- music:end -->
 
 #### My commit rhythm
