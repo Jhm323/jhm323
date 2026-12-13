@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [1922 Blues](https://open.spotify.com/track/01lzwzS2jZFsBcO9n4lr4M) by Charlie Parr
+🎧 **Now playing:** [California](https://open.spotify.com/track/5eM6Rrk8rwLpUhrh7Kk5R1) by Joni Mitchell
 <!-- music:end -->
 
 #### My commit rhythm
