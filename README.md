@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [New Family](https://open.spotify.com/track/2LmaXEnDmrvVXqbW280tUr) by Orot, Orka, Uria Tsur
+🎧 **Last played:** [A Little More Free](https://open.spotify.com/track/26jwaZ9kQT49tE2YHkjdVd) by Random Rab
 <!-- music:end -->
 
 #### My commit rhythm
