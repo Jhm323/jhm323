@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Hymn To The Soul](https://open.spotify.com/track/1fffi3gi9Yd8Gxki0sxe65) by LAOR
+🎧 **Now playing:** [Force - Acoustic](https://open.spotify.com/track/6rNOMJt1rk6Ej9Arghl4TR) by Yaima
 <!-- music:end -->
 
 #### My commit rhythm
