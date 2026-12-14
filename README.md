@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Gaia Nector](https://open.spotify.com/track/6mdhHkB9czlIdJL1EtgmqC) by Masood Ali Khan
+🎧 **Now playing:** [Hymn To The Soul](https://open.spotify.com/track/1fffi3gi9Yd8Gxki0sxe65) by LAOR
 <!-- music:end -->
 
 #### My commit rhythm
