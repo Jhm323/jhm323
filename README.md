@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Green & Gold](https://open.spotify.com/track/4VPpZXXeZHfpzvHNaPjLcF) by Lianne La Havas
+🎧 **Now playing:** [Bamana Niya](https://open.spotify.com/track/3kUGQ0kH8rfRMAn7y9bH8r) by Toubab Krewe
 <!-- music:end -->
 
 #### My commit rhythm
