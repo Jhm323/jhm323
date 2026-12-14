@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Amoriri](https://open.spotify.com/track/1aiXm3eoXBTy77geMn36x4) by Ape Chimba, Ebyän
+🎧 **Now playing:** [Mes Couleurs](https://open.spotify.com/track/4lqJQCH8KjRk5ylg7KRliH) by Thornato, Bachan Kaur
 <!-- music:end -->
 
 #### My commit rhythm
