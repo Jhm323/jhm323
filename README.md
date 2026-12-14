@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Pismo Ceniza](https://open.spotify.com/track/7bxIoEiccIx4EYcMWSHQoU) by Yeahman, Orsso
+🎧 **Now playing:** [Blues Boys Tune](https://open.spotify.com/track/63wEUQ8SN2S8nx2r21zTnl) by B.B. King
 <!-- music:end -->
 
 #### My commit rhythm
