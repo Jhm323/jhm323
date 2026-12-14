@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Albala](https://open.spotify.com/track/1hMKsGWBwZS860bUtzw1FX) by Samba Touré
+🎧 **Last played:** [Gaia Nector](https://open.spotify.com/track/6mdhHkB9czlIdJL1EtgmqC) by Masood Ali Khan
 <!-- music:end -->
 
 #### My commit rhythm
