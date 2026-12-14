@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Shaking The Tree](https://open.spotify.com/track/5XZVeiIA5zPA2VLDFAjvLn) by Peter Gabriel
+🎧 **Now playing:** [Green & Gold](https://open.spotify.com/track/4VPpZXXeZHfpzvHNaPjLcF) by Lianne La Havas
 <!-- music:end -->
 
 #### My commit rhythm
