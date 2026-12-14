@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Mes Couleurs](https://open.spotify.com/track/4lqJQCH8KjRk5ylg7KRliH) by Thornato, Bachan Kaur
+🎧 **Now playing:** [Into The Deep Blue](https://open.spotify.com/track/61fc9cJ3nY0E4X5hjTqq0J) by Lemon And Soul, Gil Hadash
 <!-- music:end -->
 
 #### My commit rhythm
