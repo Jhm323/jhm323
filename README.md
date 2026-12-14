@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Lullaby for Little Spoon](https://open.spotify.com/track/12rHn4OkYv80WUQ0jfThWJ) by Pete Kuzma
+🎧 **Now playing:** [A golden womb manifesting the cosmos](https://open.spotify.com/track/1DvqO0ppTP8d0Ga1BjAxP2) by Aron Estocolmo
 <!-- music:end -->
 
 #### My commit rhythm
