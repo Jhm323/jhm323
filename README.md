@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [First Light](https://open.spotify.com/track/0xCYHtz6bHgKY9zqP7Yciu) by Hozier
+🎧 **Now playing:** [Shaking The Tree](https://open.spotify.com/track/5XZVeiIA5zPA2VLDFAjvLn) by Peter Gabriel
 <!-- music:end -->
 
 #### My commit rhythm
