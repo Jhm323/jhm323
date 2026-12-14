@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [First Light](https://open.spotify.com/track/0xCYHtz6bHgKY9zqP7Yciu) by Hozier
+🎧 **Now playing:** [Om Namo Bhagavate Vasudevaya](https://open.spotify.com/track/3SKEsZwjbeU6AhzSCNkYcm) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
