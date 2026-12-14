@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [A golden womb manifesting the cosmos](https://open.spotify.com/track/1DvqO0ppTP8d0Ga1BjAxP2) by Aron Estocolmo
+🎧 **Now playing:** [For What it's Worth \(India Dub\)](https://open.spotify.com/track/32xK08TMVaT1PrfpdV6deD) by DJ Drez, Joey Lugassy
 <!-- music:end -->
 
 #### My commit rhythm
