@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [I Hope You Know](https://open.spotify.com/track/24EzhVy3fEz9JKvXHI0wFa) by Supaman, Ashley Hall
+🎧 **Now playing:** [Lullaby for Little Spoon](https://open.spotify.com/track/12rHn4OkYv80WUQ0jfThWJ) by Pete Kuzma
 <!-- music:end -->
 
 #### My commit rhythm
