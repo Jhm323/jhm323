@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Kashi Vishwanath Gange](https://open.spotify.com/track/6OVfXhkJPVxAKC93soVRa7) by Krishna Das
+🎧 **Now playing:** [Raíz](https://open.spotify.com/track/4fDwxWXafzNfBVT4aY3Am8) by Bomba Estéreo
 <!-- music:end -->
 
 #### My commit rhythm
