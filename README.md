@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Jamming - Eric “E.T.” Thorngren Remix](https://open.spotify.com/track/6XRVx8N99dG7ORZFRVNCB1) by Bob Marley & The Wailers
+🎧 **Now playing:** [First Light](https://open.spotify.com/track/0xCYHtz6bHgKY9zqP7Yciu) by Hozier
 <!-- music:end -->
 
 #### My commit rhythm
