@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Bamana Niya](https://open.spotify.com/track/3kUGQ0kH8rfRMAn7y9bH8r) by Toubab Krewe
+🎧 **Last played:** [First Light](https://open.spotify.com/track/0xCYHtz6bHgKY9zqP7Yciu) by Hozier
 <!-- music:end -->
 
 #### My commit rhythm
