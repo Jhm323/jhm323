@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Thank You](https://open.spotify.com/track/40sBCf2AObPBxvGICYxzC9) by Ley Line
+🎧 **Last played:** [Only the Wild Ones](https://open.spotify.com/track/3LwjMORRPuf7j7WiFHW350) by DISPATCH
 <!-- music:end -->
 
 #### My commit rhythm
