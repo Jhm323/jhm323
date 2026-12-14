@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Force - Acoustic](https://open.spotify.com/track/6rNOMJt1rk6Ej9Arghl4TR) by Yaima
+🎧 **Now playing:** [Nterini - A COLORS SHOW](https://open.spotify.com/track/3G7Mvni5YaF5UgJWGp5nQe) by Fatoumata Diawara, COLORS
 <!-- music:end -->
 
 #### My commit rhythm
