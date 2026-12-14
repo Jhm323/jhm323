@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [I Hope You Know](https://open.spotify.com/track/24EzhVy3fEz9JKvXHI0wFa) by Supaman, Ashley Hall
+🎧 **Last played:** [I Hope You Know](https://open.spotify.com/track/24EzhVy3fEz9JKvXHI0wFa) by Supaman, Ashley Hall
 <!-- music:end -->
 
 #### My commit rhythm
