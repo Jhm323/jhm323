@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Tamiditin](https://open.spotify.com/track/49ImdvZj4DxVWmr4UAAEtL) by Tinariwen
+🎧 **Now playing:** [1922 Blues](https://open.spotify.com/track/01lzwzS2jZFsBcO9n4lr4M) by Charlie Parr
 <!-- music:end -->
 
 #### My commit rhythm
