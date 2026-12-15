@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [1922 Blues](https://open.spotify.com/track/01lzwzS2jZFsBcO9n4lr4M) by Charlie Parr
+🎧 **Last played:** [Hasta siempre, comandante](https://open.spotify.com/track/7hkonDFRZcNQI2NQ7BhRQl) by Carlos Puebla Y Sus Tradicionales
 <!-- music:end -->
 
 #### My commit rhythm
