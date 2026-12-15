@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [For What it's Worth \(India Dub\)](https://open.spotify.com/track/32xK08TMVaT1PrfpdV6deD) by DJ Drez, Joey Lugassy
+🎧 **Now playing:** [Raíz](https://open.spotify.com/track/4fDwxWXafzNfBVT4aY3Am8) by Bomba Estéreo
 <!-- music:end -->
 
 #### My commit rhythm
