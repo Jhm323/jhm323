@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Kama Sumatra](https://open.spotify.com/track/2PiJU7flgOKof9tl61UWal) by Little Stranger
+🎧 **Now playing:** [Tamiditin](https://open.spotify.com/track/49ImdvZj4DxVWmr4UAAEtL) by Tinariwen
 <!-- music:end -->
 
 #### My commit rhythm
