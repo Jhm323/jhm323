@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Into The Deep Blue](https://open.spotify.com/track/61fc9cJ3nY0E4X5hjTqq0J) by Lemon And Soul, Gil Hadash
+🎧 **Now playing:** [For What it's Worth \(India Dub\)](https://open.spotify.com/track/32xK08TMVaT1PrfpdV6deD) by DJ Drez, Joey Lugassy
 <!-- music:end -->
 
 #### My commit rhythm
