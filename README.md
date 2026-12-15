@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [A golden womb manifesting the cosmos](https://open.spotify.com/track/1DvqO0ppTP8d0Ga1BjAxP2) by Aron Estocolmo
+🎧 **Now playing:** [Forest Echo](https://open.spotify.com/track/5iZpLWHUrQQOb1kmsvNtHO) by CloZinger
 <!-- music:end -->
 
 #### My commit rhythm
