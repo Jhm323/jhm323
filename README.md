@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ocean of Ram Hanuman Chalisa](https://open.spotify.com/track/5JHi9v5e8daZVWtrzdvsYb) by Nina Rao, Krishna Das
+🎧 **Last played:** [Into The Deep Blue](https://open.spotify.com/track/61fc9cJ3nY0E4X5hjTqq0J) by Lemon And Soul, Gil Hadash
 <!-- music:end -->
 
 #### My commit rhythm
