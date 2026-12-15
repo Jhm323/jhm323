@@ -8,11 +8,11 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:start -->
 - [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated 4 days ago)_
 - [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 12 days ago)_
-- [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 13 days ago)_
+- [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 2 weeks ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [A Little More Free](https://open.spotify.com/track/26jwaZ9kQT49tE2YHkjdVd) by Random Rab
+🎧 **Now playing:** [Kama Sumatra](https://open.spotify.com/track/2PiJU7flgOKof9tl61UWal) by Little Stranger
 <!-- music:end -->
 
 #### My commit rhythm
