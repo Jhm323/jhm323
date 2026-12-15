@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Raíz](https://open.spotify.com/track/4fDwxWXafzNfBVT4aY3Am8) by Bomba Estéreo
+🎧 **Now playing:** [Frequency](https://open.spotify.com/track/7dx9O2DywPNhB5OzMVuQQ6) by Sylvan Esso
 <!-- music:end -->
 
 #### My commit rhythm
