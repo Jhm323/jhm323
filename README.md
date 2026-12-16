@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Bloom](https://open.spotify.com/track/5thytQyWjWecUJY5FLFIy6) by Deya Dova
+🎧 **Now playing:** [Dear Mr. Fantasy](https://open.spotify.com/track/5CGpPUcUahMuLzkNK9ZgPP) by Traffic
 <!-- music:end -->
 
 #### My commit rhythm
