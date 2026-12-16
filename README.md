@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [The Underdog](https://open.spotify.com/track/7cDbqFvw45zdLHGltdb1g9) by Spoon
+🎧 **Last played:** [Crazy On You](https://open.spotify.com/track/5zH710lFSLtkHbMkslLDjR) by Heart
 <!-- music:end -->
 
 #### My commit rhythm
