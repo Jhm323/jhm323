@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Salvaje Libertad](https://open.spotify.com/track/61M7r86xWdSIhQ9xxvx0d2) by Derrok
+🎧 **Last played:** [Salvaje Libertad](https://open.spotify.com/track/61M7r86xWdSIhQ9xxvx0d2) by Derrok
 <!-- music:end -->
 
 #### My commit rhythm
