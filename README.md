@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Moon - Alvaro Suarez Remix](https://open.spotify.com/track/0MTPgQdn4dOvRc4n1jSicW) by Faran Ensemble, Alvaro Suarez
+🎧 **Last played:** [Moon - Alvaro Suarez Remix](https://open.spotify.com/track/0MTPgQdn4dOvRc4n1jSicW) by Faran Ensemble, Alvaro Suarez
 <!-- music:end -->
 
 #### My commit rhythm
