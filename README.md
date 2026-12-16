@@ -6,13 +6,13 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 
 #### Currently building
 <!-- building:start -->
+- [Mother-Meera](https://github.com/Jhm323/Mother-Meera): A LinkeTree type site that is flat, simple, and sole function is to direct social media traffic to Mother Meera's accounts _(updated today)_
 - [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated 5 days ago)_
 - [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 13 days ago)_
-- [jobsite-lens](https://github.com/Jhm323/jobsite-lens): PPE for translation on the job site _(updated 2 weeks ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dear Mr. Fantasy](https://open.spotify.com/track/5CGpPUcUahMuLzkNK9ZgPP) by Traffic
+🎧 **Now playing:** [Do You Realize??](https://open.spotify.com/track/2DFRFqWNahKtFD112H2iEZ) by The Flaming Lips
 <!-- music:end -->
 
 #### My commit rhythm
