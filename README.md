@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [A New Path](https://open.spotify.com/track/3Xo7oZRNyeks97BBbToCt0) by Nomadic
+🎧 **Now playing:** [Bloom](https://open.spotify.com/track/5thytQyWjWecUJY5FLFIy6) by Deya Dova
 <!-- music:end -->
 
 #### My commit rhythm
