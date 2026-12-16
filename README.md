@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Do You Realize??](https://open.spotify.com/track/2DFRFqWNahKtFD112H2iEZ) by The Flaming Lips
+🎧 **Now playing:** [The Underdog](https://open.spotify.com/track/7cDbqFvw45zdLHGltdb1g9) by Spoon
 <!-- music:end -->
 
 #### My commit rhythm
