@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Kulu](https://open.spotify.com/track/4Z1SwrQ2E9mOrXDTuP1bTD) by N'Gou Bagayoko
+🎧 **Now playing:** [A New Path](https://open.spotify.com/track/3Xo7oZRNyeks97BBbToCt0) by Nomadic
 <!-- music:end -->
 
 #### My commit rhythm
