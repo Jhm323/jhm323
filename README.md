@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ganesha Sharanam](https://open.spotify.com/track/2W0c1JAFUu0cYvOozUea9n) by Jai Uttal
+🎧 **Now playing:** [Salvaje Libertad](https://open.spotify.com/track/61M7r86xWdSIhQ9xxvx0d2) by Derrok
 <!-- music:end -->
 
 #### My commit rhythm
