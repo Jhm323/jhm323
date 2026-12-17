@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Waterfalls](https://open.spotify.com/track/6qspW4YKycviDFjHBOaqUY) by TLC
+🎧 **Now playing:** [Moonage Daydream - 2012 Remaster](https://open.spotify.com/track/6mib3N4E8PZHAGQ3xy7bho) by David Bowie
 <!-- music:end -->
 
 #### My commit rhythm
