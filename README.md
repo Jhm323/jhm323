@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [9 to 5](https://open.spotify.com/track/6qpt8RfvSz67i1UzPusvFt) by Dolly Parton
+🎧 **Now playing:** [Last Train to London](https://open.spotify.com/track/6xE6ZWzK1YDDSYzqOCoQlz) by Electric Light Orchestra
 <!-- music:end -->
 
 #### My commit rhythm
