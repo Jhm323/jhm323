@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Last Train to London](https://open.spotify.com/track/6xE6ZWzK1YDDSYzqOCoQlz) by Electric Light Orchestra
+🎧 **Now playing:** [American Pie](https://open.spotify.com/track/1fDsrQ23eTAVFElUMaf38X) by Don McLean
 <!-- music:end -->
 
 #### My commit rhythm
