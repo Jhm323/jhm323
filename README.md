@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Only Time](https://open.spotify.com/track/6FLwmdmW77N1Pxb1aWsZmO) by Enya
+🎧 **Now playing:** [Hooked On A Feeling](https://open.spotify.com/track/6Ac4NVYYl2U73QiTt11ZKd) by Blue Swede, Björn Skifs
 <!-- music:end -->
 
 #### My commit rhythm
