@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [American Pie](https://open.spotify.com/track/1fDsrQ23eTAVFElUMaf38X) by Don McLean
+🎧 **Last played:** [It Ain't Over 'Til It's Over](https://open.spotify.com/track/6VnpKLtfNH4Dk09YSGPSyR) by Lenny Kravitz
 <!-- music:end -->
 
 #### My commit rhythm
