@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Like a Prayer](https://open.spotify.com/track/2v7ywbUzCgcVohHaKUcacV) by Madonna
+🎧 **Now playing:** [9 to 5](https://open.spotify.com/track/6qpt8RfvSz67i1UzPusvFt) by Dolly Parton
 <!-- music:end -->
 
 #### My commit rhythm
