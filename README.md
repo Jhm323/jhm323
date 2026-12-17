@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Agua de estrellas - Lagartijeando Remix](https://open.spotify.com/track/6b4gPoUHQubwkbABY0bY7f) by Bachan Kaur, Lagartijeando
+🎧 **Now playing:** [Mountain Chalisa](https://open.spotify.com/track/3u7DXaSX9lWdcd5mkgHiVj) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
