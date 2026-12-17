@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Moonage Daydream - 2012 Remaster](https://open.spotify.com/track/6mib3N4E8PZHAGQ3xy7bho) by David Bowie
+🎧 **Now playing:** [O-o-h Child](https://open.spotify.com/track/74JdR9aXE6I74oS1BVRsvb) by The Five Stairsteps
 <!-- music:end -->
 
 #### My commit rhythm
