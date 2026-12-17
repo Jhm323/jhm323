@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Nina Chalisa](https://open.spotify.com/track/74BcW0aY8s1FSZWBEsKxsP) by Krishna Das
+🎧 **Now playing:** [Good Ole Chalisa](https://open.spotify.com/track/35iiaiPuz04ZIbUl3wGbBg) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
