@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Come and Get Your Love - Single Version](https://open.spotify.com/track/7GVUmCP00eSsqc4tzj1sDD) by Redbone
+🎧 **Now playing:** [Like a Prayer](https://open.spotify.com/track/2v7ywbUzCgcVohHaKUcacV) by Madonna
 <!-- music:end -->
 
 #### My commit rhythm
