@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [I'm Not In Love](https://open.spotify.com/track/5HQEmiV2lKnSO6qa2fsR7x) by 10cc
+🎧 **Now playing:** [Come and Get Your Love - Single Version](https://open.spotify.com/track/7GVUmCP00eSsqc4tzj1sDD) by Redbone
 <!-- music:end -->
 
 #### My commit rhythm
