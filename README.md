@@ -6,13 +6,13 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 
 #### Currently building
 <!-- building:start -->
-- [Mother-Meera](https://github.com/Jhm323/Mother-Meera): A LinkeTree type site that is flat, simple, and sole function is to direct social media traffic to Mother Meera's accounts _(updated today)_
+- [Mother-Meera](https://github.com/Jhm323/Mother-Meera): A LinkeTree type site that is flat, simple, and sole function is to direct social media traffic to Mother Meera's accounts _(updated yesterday)_
 - [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated 6 days ago)_
 - [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 2 weeks ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [My Sweet Lord - 2014 Remaster](https://open.spotify.com/track/0KZodeWxqxd88F9wY1cqgs) by George Harrison
+🎧 **Now playing:** [Raíz](https://open.spotify.com/track/4fDwxWXafzNfBVT4aY3Am8) by Bomba Estéreo
 <!-- music:end -->
 
 #### My commit rhythm
