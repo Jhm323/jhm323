@@ -8,11 +8,11 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:start -->
 - [Mother-Meera](https://github.com/Jhm323/Mother-Meera): A LinkeTree type site that is flat, simple, and sole function is to direct social media traffic to Mother Meera's accounts _(updated today)_
 - [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated 5 days ago)_
-- [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 13 days ago)_
+- [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 2 weeks ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [O-o-h Child](https://open.spotify.com/track/74JdR9aXE6I74oS1BVRsvb) by The Five Stairsteps
+🎧 **Last played:** [Fooled Around And Fell In Love](https://open.spotify.com/track/6BJTagJUFeUxHpVWxTmatw) by Elvin Bishop
 <!-- music:end -->
 
 #### My commit rhythm
