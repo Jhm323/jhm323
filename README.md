@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [I Hope You Know](https://open.spotify.com/track/24EzhVy3fEz9JKvXHI0wFa) by Supaman, Ashley Hall
+🎧 **Now playing:** [Nina Chalisa](https://open.spotify.com/track/74BcW0aY8s1FSZWBEsKxsP) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
