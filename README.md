@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ain't No Mountain High Enough](https://open.spotify.com/track/7tqhbajSfrz2F7E1Z75ASX) by Marvin Gaye, Tammi Terrell
+🎧 **Now playing:** [Only Time](https://open.spotify.com/track/6FLwmdmW77N1Pxb1aWsZmO) by Enya
 <!-- music:end -->
 
 #### My commit rhythm
