@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [My Sweet Lord](https://open.spotify.com/track/0gVCFdvavY7YRsIpssaxaz) by Damian Marley
+🎧 **Now playing:** [When I Get My Hands On You](https://open.spotify.com/track/4Fs6KJzg4d0xrGZt7wrC0M) by The New Basement Tapes
 <!-- music:end -->
 
 #### My commit rhythm
