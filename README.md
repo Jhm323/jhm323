@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ya Devi Sarvabhuteshu](https://open.spotify.com/track/09T1VrepvQFyoP54bn0DM9) by Nina Rao
+🎧 **Now playing:** [My Sweet Lord](https://open.spotify.com/track/0gVCFdvavY7YRsIpssaxaz) by Damian Marley
 <!-- music:end -->
 
 #### My commit rhythm
