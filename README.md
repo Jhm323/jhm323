@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [She](https://open.spotify.com/track/1b5IFi3MXIzWEfD8VP3ru0) by Alice Phoebe Lou
+🎧 **Now playing:** [Dance Yrself Clean](https://open.spotify.com/track/2cmRpmO04TLaKPzmAzySYZ) by LCD Soundsystem
 <!-- music:end -->
 
 #### My commit rhythm
