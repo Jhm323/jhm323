@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Breathe](https://open.spotify.com/track/0uKrhHBDUQ4w5fv4qwOubP) by Télépopmusik, Angela McCluskey
+🎧 **Last played:** [Tom's Diner - 7" Version](https://open.spotify.com/track/4QtScYyh6Yxio27udYPhh0) by DNA, Suzanne Vega, Neal Slateford, Nick Batt
 <!-- music:end -->
 
 #### My commit rhythm
