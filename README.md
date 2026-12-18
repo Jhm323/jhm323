@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Tom's Diner - 7" Version](https://open.spotify.com/track/4QtScYyh6Yxio27udYPhh0) by DNA, Suzanne Vega, Neal Slateford, Nick Batt
+🎧 **Now playing:** [Someone Great](https://open.spotify.com/track/2VGDntFPvgvqSiUf9ITEfW) by LCD Soundsystem
 <!-- music:end -->
 
 #### My commit rhythm
