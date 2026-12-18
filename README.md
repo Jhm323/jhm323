@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Radhe Govinda](https://open.spotify.com/track/5DOiMQwO8JwvyUzRv2jw0R) by Radhika Das
+🎧 **Now playing:** [Lucky - GC Presents: Evergreen - Live](https://open.spotify.com/track/3mL6cKXELgwxXNz0545QhE) by Tish Hyman, Hokage Simon
 <!-- music:end -->
 
 #### My commit rhythm
