@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Lucky - GC Presents: Evergreen - Live](https://open.spotify.com/track/3mL6cKXELgwxXNz0545QhE) by Tish Hyman, Hokage Simon
+🎧 **Now playing:** [Breathe](https://open.spotify.com/track/0uKrhHBDUQ4w5fv4qwOubP) by Télépopmusik, Angela McCluskey
 <!-- music:end -->
 
 #### My commit rhythm
