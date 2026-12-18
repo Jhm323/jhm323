@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [American Pie](https://open.spotify.com/track/1fDsrQ23eTAVFElUMaf38X) by Don McLean
+🎧 **Last played:** [Mi Swing es Tropical](https://open.spotify.com/track/3zK2IUdvnOaKWC3yCP0P3C) by Nickodemus, Quantic, Tempo
 <!-- music:end -->
 
 #### My commit rhythm
