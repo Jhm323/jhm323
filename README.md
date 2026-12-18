@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Gold](https://open.spotify.com/track/1Ll09EiN5ffeFl1xNZB2Uk) by Chet Faker
+🎧 **Now playing:** [The Passenger](https://open.spotify.com/track/15BQ7vEDv2LJuh8TxWIhtd) by Iggy Pop
 <!-- music:end -->
 
 #### My commit rhythm
