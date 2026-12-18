@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [When I Get My Hands On You](https://open.spotify.com/track/4Fs6KJzg4d0xrGZt7wrC0M) by The New Basement Tapes
+🎧 **Now playing:** [Bullet With Butterfly Wings](https://open.spotify.com/track/0KwS7UzjiMQQCRELu6GStg) by The Smashing Pumpkins
 <!-- music:end -->
 
 #### My commit rhythm
