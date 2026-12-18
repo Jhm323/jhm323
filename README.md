@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Can't Find My Way Home](https://open.spotify.com/track/0n0ciaddRLUUqTFmtPxHXe) by Ellen McIlwaine
+🎧 **Now playing:** [She](https://open.spotify.com/track/1b5IFi3MXIzWEfD8VP3ru0) by Alice Phoebe Lou
 <!-- music:end -->
 
 #### My commit rhythm
