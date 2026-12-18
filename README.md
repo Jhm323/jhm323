@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Bring Me Your Cup - Edit](https://open.spotify.com/track/0ffQpiShZZKtDN06L84FCJ) by UB40
+🎧 **Last played:** [Can't Find My Way Home](https://open.spotify.com/track/0n0ciaddRLUUqTFmtPxHXe) by Ellen McIlwaine
 <!-- music:end -->
 
 #### My commit rhythm
