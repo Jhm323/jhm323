@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Mi Swing es Tropical](https://open.spotify.com/track/3zK2IUdvnOaKWC3yCP0P3C) by Nickodemus, Quantic, Tempo
+🎧 **Now playing:** [Dreams - Remastered 2026](https://open.spotify.com/track/458JkK5eJhh4C4s6nTuz7g) by The Cranberries
 <!-- music:end -->
 
 #### My commit rhythm
