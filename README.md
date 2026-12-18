@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [BIRDS](https://open.spotify.com/track/0kshHISCRGn9MwpkbqafG4) by Turnstile
+🎧 **Last played:** [Bring Me Your Cup - Edit](https://open.spotify.com/track/0ffQpiShZZKtDN06L84FCJ) by UB40
 <!-- music:end -->
 
 #### My commit rhythm
