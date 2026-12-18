@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dance Yrself Clean](https://open.spotify.com/track/2cmRpmO04TLaKPzmAzySYZ) by LCD Soundsystem
+🎧 **Now playing:** [Gold](https://open.spotify.com/track/1Ll09EiN5ffeFl1xNZB2Uk) by Chet Faker
 <!-- music:end -->
 
 #### My commit rhythm
