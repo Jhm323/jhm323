@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Mirando El Fuego](https://open.spotify.com/track/1yTD2sqFUnRvD1Z1WwrAjL) by El Búho, Joaquín Cornejo, Minuk
+🎧 **Now playing:** [Nanã](https://open.spotify.com/track/0Psz3az3RIYfJpnsajBT8N) by Polo & Pan
 <!-- music:end -->
 
 #### My commit rhythm
