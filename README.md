@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Got To Give It Up - Pt. 1](https://open.spotify.com/track/22XxTWCOfKxQj3BtJu7GnK) by Marvin Gaye
+🎧 **Last played:** [Witchoo](https://open.spotify.com/track/6W9rbkBueZQrwuzO24GHZ2) by Durand Jones & The Indications, Durand Jones, Aaron Frazer
 <!-- music:end -->
 
 #### My commit rhythm
