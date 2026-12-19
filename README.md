@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dumb Love](https://open.spotify.com/track/2Al2n6ziP5XjIMZEL4laQj) by NEIL FRANCES
+🎧 **Now playing:** [Mirando El Fuego](https://open.spotify.com/track/1yTD2sqFUnRvD1Z1WwrAjL) by El Búho, Joaquín Cornejo, Minuk
 <!-- music:end -->
 
 #### My commit rhythm
