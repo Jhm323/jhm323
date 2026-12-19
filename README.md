@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [LEMONADE](https://open.spotify.com/track/29UECtQE2aqbuHIjvAlAU8) by Forrest Frank, The Figs
+🎧 **Now playing:** [Got To Give It Up - Pt. 1](https://open.spotify.com/track/22XxTWCOfKxQj3BtJu7GnK) by Marvin Gaye
 <!-- music:end -->
 
 #### My commit rhythm
