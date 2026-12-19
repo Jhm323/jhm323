@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dress](https://open.spotify.com/track/29yWkZYR3x5KviEWmoKcUk) by Sylvan Esso
+🎧 **Last played:** [Chaise Longue](https://open.spotify.com/track/0nys6GusuHnjSYLW0PYYb7) by Wet Leg
 <!-- music:end -->
 
 #### My commit rhythm
