@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Chaise Longue](https://open.spotify.com/track/0nys6GusuHnjSYLW0PYYb7) by Wet Leg
+🎧 **Now playing:** [Dorothy](https://open.spotify.com/track/2GuIRSthEpYN5MO6PGD7Vx) by Polo & Pan
 <!-- music:end -->
 
 #### My commit rhythm
