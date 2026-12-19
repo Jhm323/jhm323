@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Nina Chalisa](https://open.spotify.com/track/74BcW0aY8s1FSZWBEsKxsP) by Krishna Das
+🎧 **Now playing:** [Dress](https://open.spotify.com/track/29yWkZYR3x5KviEWmoKcUk) by Sylvan Esso
 <!-- music:end -->
 
 #### My commit rhythm
