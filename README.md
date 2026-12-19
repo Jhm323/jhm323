@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Nanã](https://open.spotify.com/track/0Psz3az3RIYfJpnsajBT8N) by Polo & Pan
+🎧 **Last played:** [LEMONADE](https://open.spotify.com/track/29UECtQE2aqbuHIjvAlAU8) by Forrest Frank, The Figs
 <!-- music:end -->
 
 #### My commit rhythm
