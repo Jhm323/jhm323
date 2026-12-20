@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [You're All I Want For Christmas](https://open.spotify.com/track/3TKli016N6D1XnU0Jz8xVx) by Smoke & Mirrors Trio
+🎧 **Now playing:** [It's Beginning to Look a Lot Like Christmas](https://open.spotify.com/track/3fcumenpjR2sGxEaFJaRgG) by Hudson Lights
 <!-- music:end -->
 
 #### My commit rhythm
