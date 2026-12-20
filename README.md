@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Tis the season](https://open.spotify.com/track/7lA5vslbewlQUi7gRiAbOJ) by Wonder Eve
+🎧 **Now playing:** [You're All I Want For Christmas](https://open.spotify.com/track/3TKli016N6D1XnU0Jz8xVx) by Smoke & Mirrors Trio
 <!-- music:end -->
 
 #### My commit rhythm
