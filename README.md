@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Bells Of The Season](https://open.spotify.com/track/2ua7VXHPJ1WDYenHa3tTHk) by Voluntary Dreamers
+🎧 **Now playing:** [Heaven's Chorus](https://open.spotify.com/track/3yhwYtp5JCNm6PUKLf4spO) by Brilliant Supervision
 <!-- music:end -->
 
 #### My commit rhythm
