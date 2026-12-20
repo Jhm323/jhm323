@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Silent Night](https://open.spotify.com/track/0qRZNhWZeCxTm5tDSGjaRD) by The Belgrave Trio
+🎧 **Last played:** [It's Beginning to Look a Lot Like Christmas](https://open.spotify.com/track/3fcumenpjR2sGxEaFJaRgG) by Hudson Lights
 <!-- music:end -->
 
 #### My commit rhythm
