@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Joy To The World](https://open.spotify.com/track/4YN1Raki3gobOCs0Wb1VRW) by Santiago Brown
+🎧 **Now playing:** [Bells Of The Season](https://open.spotify.com/track/2ua7VXHPJ1WDYenHa3tTHk) by Voluntary Dreamers
 <!-- music:end -->
 
 #### My commit rhythm
