@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [My Favourite Time of Year](https://open.spotify.com/track/61IXkIVYvfpKdjzEQeMU54) by Kingsley Thomas
+🎧 **Last played:** [Embraced by White](https://open.spotify.com/track/1vdUu2zoWVijUqmPu2dVV4) by Smooth Heisters
 <!-- music:end -->
 
 #### My commit rhythm
