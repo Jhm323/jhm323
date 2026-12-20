@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Angels from the Realms of Glory](https://open.spotify.com/track/4e2fU1nfb4ntzJf3b6gKTm) by Nouri
+🎧 **Now playing:** [Sleigh Ride](https://open.spotify.com/track/3R52G5gjn3i2Gv91lvY4iL) by Glass Trio
 <!-- music:end -->
 
 #### My commit rhythm
