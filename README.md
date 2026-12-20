@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Hark! the Herald Angels Sing](https://open.spotify.com/track/7qJpUIwvDjA8foBVo8ZE15) by Nighthawks Revisited
+🎧 **Now playing:** [The Holly and The Ivy](https://open.spotify.com/track/6sP3xrt0ZpwrclGDgAdNwr) by Larry Shaw Quartet
 <!-- music:end -->
 
 #### My commit rhythm
