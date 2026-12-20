@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Suzy Snowflake](https://open.spotify.com/track/58zVXwV16mxnrtwi9WBng8) by Ryder Quartet
+🎧 **Now playing:** [Here Comes Santa Claus](https://open.spotify.com/track/5J47ZMg53bfHMH1xChF7Go) by Nordic Light Trio
 <!-- music:end -->
 
 #### My commit rhythm
