@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Witchoo](https://open.spotify.com/track/6W9rbkBueZQrwuzO24GHZ2) by Durand Jones & The Indications, Durand Jones, Aaron Frazer
+🎧 **Now playing:** [Frosty the Snowman](https://open.spotify.com/track/3ziEAitg0GZH56fX6CbrDo) by Seiden Trio
 <!-- music:end -->
 
 #### My commit rhythm
