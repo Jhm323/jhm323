@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Christmas Time](https://open.spotify.com/track/3Cs5m2rS0UnYx4UWppPLP8) by Dan Evans-Parker
+🎧 **Now playing:** [O come all ye faithful](https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog) by Jeff Laine & Co
 <!-- music:end -->
 
 #### My commit rhythm
