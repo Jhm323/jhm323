@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [We Wish You a Merry Christmas](https://open.spotify.com/track/7B8SS0aj4uWcJwohbYVLyt) by The Corner Booth Trio
+🎧 **Now playing:** [Jingle Bells](https://open.spotify.com/track/05q69fBUn0jOLzb5Ayx4Xh) by Niels Henningsen
 <!-- music:end -->
 
 #### My commit rhythm
