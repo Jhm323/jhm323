@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [O come all ye faithful](https://open.spotify.com/track/4UgEfUpPFhMAQKbH9ewEog) by Jeff Laine & Co
+🎧 **Now playing:** [Santa Claus Is Comin' to Town](https://open.spotify.com/track/4DPGL4PmZdoZFUD6pMM7Ue) by Karl-Erik Trio
 <!-- music:end -->
 
 #### My commit rhythm
