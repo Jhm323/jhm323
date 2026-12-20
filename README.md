@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Heaven's Chorus](https://open.spotify.com/track/3yhwYtp5JCNm6PUKLf4spO) by Brilliant Supervision
+🎧 **Last played:** [My Favourite Time of Year](https://open.spotify.com/track/61IXkIVYvfpKdjzEQeMU54) by Kingsley Thomas
 <!-- music:end -->
 
 #### My commit rhythm
