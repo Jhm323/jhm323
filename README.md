@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Where The Snow Still Falls](https://open.spotify.com/track/4zqKyUuJZeNkYL6hshi8dr) by Andreas Gidlund
+🎧 **Now playing:** [Away in a manger](https://open.spotify.com/track/0E6J6VqH8KDsWoRW9uwNBY) by The Mill Basin Band
 <!-- music:end -->
 
 #### My commit rhythm
