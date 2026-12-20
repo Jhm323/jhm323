@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Sleigh Ride](https://open.spotify.com/track/3R52G5gjn3i2Gv91lvY4iL) by Glass Trio
+🎧 **Now playing:** [Where The Snow Still Falls](https://open.spotify.com/track/4zqKyUuJZeNkYL6hshi8dr) by Andreas Gidlund
 <!-- music:end -->
 
 #### My commit rhythm
