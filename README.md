@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Angels We Have Heard on High](https://open.spotify.com/track/0TDif8fPpS7TfXsOHLHfDn) by Henri La Mer
+🎧 **Now playing:** [The Christmas Song](https://open.spotify.com/track/0J1HBjPpOOpB9iKSbvFi6n) by Arto Ferrara
 <!-- music:end -->
 
 #### My commit rhythm
