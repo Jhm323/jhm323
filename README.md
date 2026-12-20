@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [It's Beginning To Look A Lot Like Christmas](https://open.spotify.com/track/0a3Cu9BlAgC5rHaF0sWUuF) by The Tonalité Trio
+🎧 **Now playing:** [Hark! the Herald Angels Sing](https://open.spotify.com/track/7qJpUIwvDjA8foBVo8ZE15) by Nighthawks Revisited
 <!-- music:end -->
 
 #### My commit rhythm
