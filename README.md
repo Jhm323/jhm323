@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Frosty the Snowman](https://open.spotify.com/track/3ziEAitg0GZH56fX6CbrDo) by Seiden Trio
+🎧 **Now playing:** [Christmas Serenade](https://open.spotify.com/track/4Jd9637OEC5AtH3JEXqS16) by Eternal Time Trio
 <!-- music:end -->
 
 #### My commit rhythm
