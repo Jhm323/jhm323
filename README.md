@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Jingle Bells](https://open.spotify.com/track/05q69fBUn0jOLzb5Ayx4Xh) by Niels Henningsen
+🎧 **Now playing:** [Christmas Time](https://open.spotify.com/track/3Cs5m2rS0UnYx4UWppPLP8) by Dan Evans-Parker
 <!-- music:end -->
 
 #### My commit rhythm
