@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Christmas Serenade](https://open.spotify.com/track/4Jd9637OEC5AtH3JEXqS16) by Eternal Time Trio
+🎧 **Now playing:** [We Wish You a Merry Christmas](https://open.spotify.com/track/7B8SS0aj4uWcJwohbYVLyt) by The Corner Booth Trio
 <!-- music:end -->
 
 #### My commit rhythm
