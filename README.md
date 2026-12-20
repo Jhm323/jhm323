@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Away in a manger](https://open.spotify.com/track/0E6J6VqH8KDsWoRW9uwNBY) by The Mill Basin Band
+🎧 **Now playing:** [Please come home for christmas](https://open.spotify.com/track/4CjsInvWGmHOxxVQ2sS9F4) by Jeff Laine & Co
 <!-- music:end -->
 
 #### My commit rhythm
