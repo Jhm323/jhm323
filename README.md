@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Last Train to London](https://open.spotify.com/track/6xE6ZWzK1YDDSYzqOCoQlz) by Electric Light Orchestra
+🎧 **Now playing:** [You Gotta Be](https://open.spotify.com/track/6CU0zWIWVTEnmWpSjVHM93) by Des'ree
 <!-- music:end -->
 
 #### My commit rhythm
