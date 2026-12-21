@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Bloodline](https://open.spotify.com/track/40ZNzxRpzGOnLw0ylcVueQ) by Mon Rovîa
+🎧 **Now playing:** [Life On The Run](https://open.spotify.com/track/0hQCfLsKgUJbupwRcXKpKI) by Brandi Carlile
 <!-- music:end -->
 
 #### My commit rhythm
