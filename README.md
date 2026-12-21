@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [This Must Be The Place](https://open.spotify.com/track/6PuoZT4kgw5DrUEdnQ6e01) by Sure Sure
+🎧 **Now playing:** [Letting Go](https://open.spotify.com/track/5EeqvDL2BckMvhbNtOEHAh) by Angie McMahon
 <!-- music:end -->
 
 #### My commit rhythm
