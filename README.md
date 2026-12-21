@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ocean of Ram Hanuman Chalisa](https://open.spotify.com/track/5JHi9v5e8daZVWtrzdvsYb) by Nina Rao, Krishna Das
+🎧 **Now playing:** [Can't Find My Way Home](https://open.spotify.com/track/0n0ciaddRLUUqTFmtPxHXe) by Ellen McIlwaine
 <!-- music:end -->
 
 #### My commit rhythm
