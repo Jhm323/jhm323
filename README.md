@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [I Can See Clearly Now - Edit](https://open.spotify.com/track/0DcrhZ12WcCqruCs8ibXSf) by Johnny Nash
+🎧 **Now playing:** [Time of the Season - Mono Remastered](https://open.spotify.com/track/6lx1n63qJmhzPpirxxksbI) by The Zombies
 <!-- music:end -->
 
 #### My commit rhythm
