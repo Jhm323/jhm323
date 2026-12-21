@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [You Gotta Be](https://open.spotify.com/track/6CU0zWIWVTEnmWpSjVHM93) by Des'ree
+🎧 **Now playing:** [Over the Red Cedar](https://open.spotify.com/track/5xFh8P6jYPwLj2kCfxbmbJ) by Charlie Parr
 <!-- music:end -->
 
 #### My commit rhythm
