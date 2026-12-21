@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Banho de Folhas](https://open.spotify.com/track/1RJJN0Q4lAwh13t2keNEFK) by Luedji Luna
+🎧 **Now playing:** [Messy](https://open.spotify.com/track/35ISBknsCeZQtq66xABI9g) by Lola Young
 <!-- music:end -->
 
 #### My commit rhythm
