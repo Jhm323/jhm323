@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Time of the Season - Mono Remastered](https://open.spotify.com/track/6lx1n63qJmhzPpirxxksbI) by The Zombies
+🎧 **Now playing:** [Gooey - Gilligan Moss Remix](https://open.spotify.com/track/1yshfaUkaAletecfWFVgtS) by Glass Animals, Gilligan Moss
 <!-- music:end -->
 
 #### My commit rhythm
