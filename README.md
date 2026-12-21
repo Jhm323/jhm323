@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [look up](https://open.spotify.com/track/0oEji7lz6paMOdk97XEK4Z) by Joy Oladokun
+🎧 **Now playing:** [Can't Take My Eyes Off of You - \(I Love You Baby\)](https://open.spotify.com/track/2GFExyKXf9383tSRSrEHEt) by Ms. Lauryn Hill
 <!-- music:end -->
 
 #### My commit rhythm
