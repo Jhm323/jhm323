@@ -112,7 +112,7 @@ export const CONTACT_LINKS = [
   ["Email", "mailto:james.holden.moore@gmail.com"],
   [
     "Resume",
-    "https://drive.google.com/file/d/1F1sTa-pVEGQhBesWYsBdfo6o3c1uy0dy/view?usp=sharing",
+    "https://drive.google.com/file/d/1Yr8leJuln9FQ21X0TZK2xkVx14wKaRp1/view?usp=sharing",
   ],
   ["LinkedIn", "https://www.linkedin.com/in/jholdenm"],
   ["GitHub", "https://github.com/jhm323"],
