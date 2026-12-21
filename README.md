@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Canta el Agua](https://open.spotify.com/track/7HA7pneFDkuaP3wADJIcG0) by Captain Planet, De Mar Y Rio
+🎧 **Now playing:** [A Minha Fraga - Remix](https://open.spotify.com/track/6rGnJET980DCawObZsXEjD) by El Búho, Baiuca
 <!-- music:end -->
 
 #### My commit rhythm
