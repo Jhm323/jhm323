@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Life On The Run](https://open.spotify.com/track/0hQCfLsKgUJbupwRcXKpKI) by Brandi Carlile
+🎧 **Now playing:** [My Sweet Lord - 2014 Remaster](https://open.spotify.com/track/0KZodeWxqxd88F9wY1cqgs) by George Harrison
 <!-- music:end -->
 
 #### My commit rhythm
