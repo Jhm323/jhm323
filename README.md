@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Can't Find My Way Home](https://open.spotify.com/track/0n0ciaddRLUUqTFmtPxHXe) by Ellen McIlwaine
+🎧 **Last played:** [What About Flamingos?](https://open.spotify.com/track/57JTFo58tDp0o9Rb05h7xE) by Lake Street Dive
 <!-- music:end -->
 
 #### My commit rhythm
