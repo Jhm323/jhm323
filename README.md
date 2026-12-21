@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Over the Red Cedar](https://open.spotify.com/track/5xFh8P6jYPwLj2kCfxbmbJ) by Charlie Parr
+🎧 **Now playing:** [look up](https://open.spotify.com/track/0oEji7lz6paMOdk97XEK4Z) by Joy Oladokun
 <!-- music:end -->
 
 #### My commit rhythm
