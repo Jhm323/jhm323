@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [My Sweet Lord - 2014 Remaster](https://open.spotify.com/track/0KZodeWxqxd88F9wY1cqgs) by George Harrison
+🎧 **Last played:** [Last Train to London](https://open.spotify.com/track/6xE6ZWzK1YDDSYzqOCoQlz) by Electric Light Orchestra
 <!-- music:end -->
 
 #### My commit rhythm
