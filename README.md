@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Nightflyer](https://open.spotify.com/track/6BxDMOnim3Ut7nQaOj01DJ) by Allison Russell
+🎧 **Now playing:** [Canta el Agua](https://open.spotify.com/track/7HA7pneFDkuaP3wADJIcG0) by Captain Planet, De Mar Y Rio
 <!-- music:end -->
 
 #### My commit rhythm
