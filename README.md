@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Lazy Eye](https://open.spotify.com/track/3l24Vnw1YbWv8UEKaZLjCE) by Silversun Pickups
+🎧 **Now playing:** [Heavy Foot](https://open.spotify.com/track/0p3lvrvRL6VFgfdrEPyVPG) by Mon Rovîa
 <!-- music:end -->
 
 #### My commit rhythm
