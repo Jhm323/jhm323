@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [What About Flamingos?](https://open.spotify.com/track/57JTFo58tDp0o9Rb05h7xE) by Lake Street Dive
+🎧 **Now playing:** [This Must Be The Place](https://open.spotify.com/track/6PuoZT4kgw5DrUEdnQ6e01) by Sure Sure
 <!-- music:end -->
 
 #### My commit rhythm
