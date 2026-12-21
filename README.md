@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [7](https://open.spotify.com/track/7ntO2GqG4NcID6snH3sZNw) by Prince
+🎧 **Now playing:** [Redesigning Women](https://open.spotify.com/track/7IgYxRCJtp36BlDUEoLEg7) by The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires
 <!-- music:end -->
 
 #### My commit rhythm
