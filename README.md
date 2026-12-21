@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Noku Mana](https://open.spotify.com/track/4jxcPelR8eY2hAAcMDJ4nm) by Curawaka
+🎧 **Last played:** [Noku Mana](https://open.spotify.com/track/4jxcPelR8eY2hAAcMDJ4nm) by Curawaka
 <!-- music:end -->
 
 #### My commit rhythm
