@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Messy](https://open.spotify.com/track/35ISBknsCeZQtq66xABI9g) by Lola Young
+🎧 **Now playing:** [7](https://open.spotify.com/track/7ntO2GqG4NcID6snH3sZNw) by Prince
 <!-- music:end -->
 
 #### My commit rhythm
