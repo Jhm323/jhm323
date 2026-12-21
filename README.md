@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Green & Gold](https://open.spotify.com/track/4VPpZXXeZHfpzvHNaPjLcF) by Lianne La Havas
+🎧 **Now playing:** [Coffee](https://open.spotify.com/track/30GGIrrJdSNtecPiFcVP5O) by Sylvan Esso
 <!-- music:end -->
 
 #### My commit rhythm
