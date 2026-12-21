@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Redesigning Women](https://open.spotify.com/track/7IgYxRCJtp36BlDUEoLEg7) by The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires
+🎧 **Now playing:** [Nightflyer](https://open.spotify.com/track/6BxDMOnim3Ut7nQaOj01DJ) by Allison Russell
 <!-- music:end -->
 
 #### My commit rhythm
