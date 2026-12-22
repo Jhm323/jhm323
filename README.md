@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Worship](https://open.spotify.com/track/0wEDbE7HCmrTPKxKCqKj7G) by Jon Batiste
+🎧 **Last played:** [UP!](https://open.spotify.com/track/1Bgj8C4oHOR5M3wuzb6Mmq) by Forrest Frank, Connor Price
 <!-- music:end -->
 
 #### My commit rhythm
