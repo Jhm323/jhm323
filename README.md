@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Dis kô Dis kô](https://open.spotify.com/track/2NRWckehPD8dwH2iXmjZeB) by Yin Yin
+🎧 **Now playing:** [Return of Django](https://open.spotify.com/track/2ISqAHZjtVLJALJ6z1g96b) by The Upsetters
 <!-- music:end -->
 
 #### My commit rhythm
