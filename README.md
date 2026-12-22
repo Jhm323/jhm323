@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [King](https://open.spotify.com/track/31ABtQJdfloNaGz7ZhXaN5) by Florence + The Machine
+🎧 **Now playing:** [Someone Great](https://open.spotify.com/track/2VGDntFPvgvqSiUf9ITEfW) by LCD Soundsystem
 <!-- music:end -->
 
 #### My commit rhythm
