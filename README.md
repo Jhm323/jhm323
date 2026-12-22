@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Return of Django](https://open.spotify.com/track/2ISqAHZjtVLJALJ6z1g96b) by The Upsetters
+🎧 **Now playing:** [Amoriri](https://open.spotify.com/track/1aiXm3eoXBTy77geMn36x4) by Ape Chimba, Ebyän
 <!-- music:end -->
 
 #### My commit rhythm
