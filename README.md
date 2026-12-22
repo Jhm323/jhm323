@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Let Down](https://open.spotify.com/track/4aCsgwFhbZ8CmYAotK7W2B) by Easy Star All-Stars, Toots & The Maytals
+🎧 **Now playing:** [Doin' Time](https://open.spotify.com/track/4eamJr2k9YDH8j58RSTmSc) by Sublime
 <!-- music:end -->
 
 #### My commit rhythm
