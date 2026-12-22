@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Good Day](https://open.spotify.com/track/5BYWuQEiyb6bxJGWIvsnpF) by Nappy Roots
+🎧 **Now playing:** [Let Down](https://open.spotify.com/track/4aCsgwFhbZ8CmYAotK7W2B) by Easy Star All-Stars, Toots & The Maytals
 <!-- music:end -->
 
 #### My commit rhythm
