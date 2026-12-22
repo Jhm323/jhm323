@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Victorious](https://open.spotify.com/track/6CVcXGreqw2lYnaUocFsFO) by Shub, Tia Wood
+🎧 **Now playing:** [King](https://open.spotify.com/track/31ABtQJdfloNaGz7ZhXaN5) by Florence + The Machine
 <!-- music:end -->
 
 #### My commit rhythm
