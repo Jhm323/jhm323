@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Sunshine](https://open.spotify.com/track/07lwMZLo0Nxc01nMXuiVL8) by Jungle
+🎧 **Last played:** [That's Where I Am](https://open.spotify.com/track/49EXOlUTFBGdI098L6SXDh) by Maggie Rogers
 <!-- music:end -->
 
 #### My commit rhythm
