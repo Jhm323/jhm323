@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [UP!](https://open.spotify.com/track/1Bgj8C4oHOR5M3wuzb6Mmq) by Forrest Frank, Connor Price
+🎧 **Now playing:** [Heart's Content](https://open.spotify.com/track/0pegFWSUOTiG0sLVEfxtvA) by Brandi Carlile
 <!-- music:end -->
 
 #### My commit rhythm
