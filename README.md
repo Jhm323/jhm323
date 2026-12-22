@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Someone Great](https://open.spotify.com/track/2VGDntFPvgvqSiUf9ITEfW) by LCD Soundsystem
+🎧 **Now playing:** [Dog Days Are Over](https://open.spotify.com/track/1YLJVmuzeM2YSUkCCaTNUB) by Florence + The Machine
 <!-- music:end -->
 
 #### My commit rhythm
