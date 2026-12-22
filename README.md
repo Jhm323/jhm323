@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [That's Where I Am](https://open.spotify.com/track/49EXOlUTFBGdI098L6SXDh) by Maggie Rogers
+🎧 **Now playing:** [H.S.K.T.](https://open.spotify.com/track/1uAm3q6wAdExfWTylx8zAb) by Sylvan Esso
 <!-- music:end -->
 
 #### My commit rhythm
