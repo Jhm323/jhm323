@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Amoriri](https://open.spotify.com/track/1aiXm3eoXBTy77geMn36x4) by Ape Chimba, Ebyän
+🎧 **Last played:** [Right Where You Need To Be](https://open.spotify.com/track/1HCkUrZAOsbS0mFXt4JCWW) by LVDY, DJ Taz Rashid
 <!-- music:end -->
 
 #### My commit rhythm
