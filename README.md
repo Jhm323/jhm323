@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Heart's Content](https://open.spotify.com/track/0pegFWSUOTiG0sLVEfxtvA) by Brandi Carlile
+🎧 **Now playing:** [Amoriri](https://open.spotify.com/track/1aiXm3eoXBTy77geMn36x4) by Ape Chimba, Ebyän
 <!-- music:end -->
 
 #### My commit rhythm
