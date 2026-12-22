@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Right Where You Need To Be](https://open.spotify.com/track/1HCkUrZAOsbS0mFXt4JCWW) by LVDY, DJ Taz Rashid
+🎧 **Now playing:** [Worship](https://open.spotify.com/track/0wEDbE7HCmrTPKxKCqKj7G) by Jon Batiste
 <!-- music:end -->
 
 #### My commit rhythm
