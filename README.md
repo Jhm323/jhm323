@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Drums Keep Calling](https://open.spotify.com/track/4242cbONa04ZeHNTWtzzND) by Coco & Breezy, Flagrant Drvms
+🎧 **Now playing:** [Ritual Union](https://open.spotify.com/track/5uTjNzGKCQ50synrf9dWmT) by Little Dragon
 <!-- music:end -->
 
 #### My commit rhythm
