@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Jai Sita Ram](https://open.spotify.com/track/6eEw4QH5IaGAZbVJHOhjQw) by MC YOGI
+🎧 **Last played:** [Drums Keep Calling](https://open.spotify.com/track/4242cbONa04ZeHNTWtzzND) by Coco & Breezy, Flagrant Drvms
 <!-- music:end -->
 
 #### My commit rhythm
