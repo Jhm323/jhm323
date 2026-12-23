@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Agua de estrellas - Lagartijeando Remix](https://open.spotify.com/track/6b4gPoUHQubwkbABY0bY7f) by Bachan Kaur, Lagartijeando
+🎧 **Last played:** [Pressure Drop](https://open.spotify.com/track/2EISedV2npKMtvygkykV2r) by Toots & The Maytals
 <!-- music:end -->
 
 #### My commit rhythm
