@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Sri Ram Chalisa](https://open.spotify.com/track/5XTDa7ZLkJqiXkDTyS2DOo) by Krishna Das
+🎧 **Now playing:** [Jardins](https://open.spotify.com/track/1cohWZjKlKTPNIFV5R5kqT) by Nasiri, Tribalian
 <!-- music:end -->
 
 #### My commit rhythm
