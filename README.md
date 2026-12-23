@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ritual Union](https://open.spotify.com/track/5uTjNzGKCQ50synrf9dWmT) by Little Dragon
+🎧 **Now playing:** [Jah Work](https://open.spotify.com/track/0zWwD8Kr7NAhkVGaGDKpqs) by Ben Harper
 <!-- music:end -->
 
 #### My commit rhythm
