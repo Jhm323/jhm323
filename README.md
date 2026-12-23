@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Let Down](https://open.spotify.com/track/4aCsgwFhbZ8CmYAotK7W2B) by Easy Star All-Stars, Toots & The Maytals
+🎧 **Now playing:** [Astral Plane](https://open.spotify.com/track/1ISGSSgVnZhyiOGSI8itNa) by Valerie June
 <!-- music:end -->
 
 #### My commit rhythm
