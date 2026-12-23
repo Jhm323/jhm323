@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Savanna Sultana](https://open.spotify.com/track/0TOwNrhfoYjAONEYBP7x9K) by Scott Nice
+🎧 **Last played:** [Savanna Sultana](https://open.spotify.com/track/0TOwNrhfoYjAONEYBP7x9K) by Scott Nice
 <!-- music:end -->
 
 #### My commit rhythm
