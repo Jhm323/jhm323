@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Astral Plane](https://open.spotify.com/track/1ISGSSgVnZhyiOGSI8itNa) by Valerie June
+🎧 **Last played:** [Jai Sita Ram](https://open.spotify.com/track/6eEw4QH5IaGAZbVJHOhjQw) by MC YOGI
 <!-- music:end -->
 
 #### My commit rhythm
