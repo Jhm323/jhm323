@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [The Lime Tree](https://open.spotify.com/track/5IOmDUnTJwLQAuQnkPRCz5) by Trevor Hall
+🎧 **Now playing:** [Theme For Namgar - Crussen Edit](https://open.spotify.com/track/2HcveAOhYlTjXiBNOv4bTF) by Crussen, Ole Jørn Myklebust
 <!-- music:end -->
 
 #### My commit rhythm
