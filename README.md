@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Into The Deep Blue](https://open.spotify.com/track/61fc9cJ3nY0E4X5hjTqq0J) by Lemon And Soul, Gil Hadash
+🎧 **Now playing:** [Farther Along](https://open.spotify.com/track/07NIYVfqDhic14b0A4Zue7) by Ellen McIlwaine
 <!-- music:end -->
 
 #### My commit rhythm
