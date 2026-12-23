@@ -7,12 +7,12 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 #### Currently building
 <!-- building:start -->
 - [Mother-Meera](https://github.com/Jhm323/Mother-Meera): A LinkeTree type site that is flat, simple, and sole function is to direct social media traffic to Mother Meera's accounts _(updated 6 days ago)_
-- [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated 11 days ago)_
+- [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated 12 days ago)_
 - [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 2 weeks ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Theme For Namgar - Crussen Edit](https://open.spotify.com/track/2HcveAOhYlTjXiBNOv4bTF) by Crussen, Ole Jørn Myklebust
+🎧 **Now playing:** [Agua de estrellas - Lagartijeando Remix](https://open.spotify.com/track/6b4gPoUHQubwkbABY0bY7f) by Bachan Kaur, Lagartijeando
 <!-- music:end -->
 
 #### My commit rhythm
