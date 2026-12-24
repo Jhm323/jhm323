@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Yuletide](https://open.spotify.com/track/3YiqX79C4jWKkF3nmGodiu) by Rudy Winston
+🎧 **Last played:** [Here Comes Santa Claus](https://open.spotify.com/track/5J47ZMg53bfHMH1xChF7Go) by Nordic Light Trio
 <!-- music:end -->
 
 #### My commit rhythm
