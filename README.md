@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [This Christmas](https://open.spotify.com/track/2wECVlvwseHtgUOoTVROVm) by Dean St. Trio
+🎧 **Last played:** [White Christmas](https://open.spotify.com/track/57IolfqCz7kXFdE5bGXXQB) by Sam Creese
 <!-- music:end -->
 
 #### My commit rhythm
