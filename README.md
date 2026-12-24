@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Quiet Eve in December](https://open.spotify.com/track/0KYwg7gjS2sxiiyQG7poIC) by Billie Shaw
+🎧 **Last played:** [This Christmas](https://open.spotify.com/track/2wECVlvwseHtgUOoTVROVm) by Dean St. Trio
 <!-- music:end -->
 
 #### My commit rhythm
