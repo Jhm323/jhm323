@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Santa Claus Is Comin' to Town](https://open.spotify.com/track/4DPGL4PmZdoZFUD6pMM7Ue) by Karl-Erik Trio
+🎧 **Last played:** [Bernie's Chalisa](https://open.spotify.com/track/6dr3eFiOUacmpqVeC8BvQg) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
