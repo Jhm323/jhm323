@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/track/2ioguoFCOE58pRKNGMefjP) by Cecil Andrews
+🎧 **Last played:** [Snow Painting the View](https://open.spotify.com/track/6GShrBUWZ30exiGCVVoWo2) by Brilliant Supervision
 <!-- music:end -->
 
 #### My commit rhythm
