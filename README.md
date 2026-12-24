@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Hallelujah Chalisa](https://open.spotify.com/track/45MbQM49t5SGFfHijjny3B) by Krishna Das
+🎧 **Last played:** [Frosty the Snowman](https://open.spotify.com/track/3ziEAitg0GZH56fX6CbrDo) by Seiden Trio
 <!-- music:end -->
 
 #### My commit rhythm
