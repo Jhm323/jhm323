@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Happy Holidays](https://open.spotify.com/track/4MbiA7FcHLv7Ag65FD1S0K) by Trilune
+🎧 **Now playing:** [Let it Snow](https://open.spotify.com/track/7fdouZD8z3H05NzuqHNKvz) by Jeroen Granneman
 <!-- music:end -->
 
 #### My commit rhythm
