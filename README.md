@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Snow Painting the View](https://open.spotify.com/track/6GShrBUWZ30exiGCVVoWo2) by Brilliant Supervision
+🎧 **Last played:** [Happy Christmas, Little Friend](https://open.spotify.com/track/4k9rdBjThAkWE6dkGRT3a2) by Smoke & Mirrors Trio
 <!-- music:end -->
 
 #### My commit rhythm
