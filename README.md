@@ -8,11 +8,11 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:start -->
 - [Mother-Meera](https://github.com/Jhm323/Mother-Meera): A LinkeTree type site that is flat, simple, and sole function is to direct social media traffic to Mother Meera's accounts _(updated 7 days ago)_
 - [heat-map-widget](https://github.com/Jhm323/heat-map-widget) _(updated 12 days ago)_
-- [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 2 weeks ago)_
+- [destination-trip-planner](https://github.com/Jhm323/destination-trip-planner) _(updated 3 weeks ago)_
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Jingle Bells](https://open.spotify.com/track/05q69fBUn0jOLzb5Ayx4Xh) by Niels Henningsen
+🎧 **Last played:** [Ding Dong Merrily on High](https://open.spotify.com/track/0ETXxrPmqmWNuxpuHRqWfb) by Holborns
 <!-- music:end -->
 
 #### My commit rhythm
