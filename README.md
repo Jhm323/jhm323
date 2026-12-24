@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [White Christmas](https://open.spotify.com/track/57IolfqCz7kXFdE5bGXXQB) by Sam Creese
+🎧 **Last played:** [I Saw Mommy Kissing Santa Claus](https://open.spotify.com/track/2ioguoFCOE58pRKNGMefjP) by Cecil Andrews
 <!-- music:end -->
 
 #### My commit rhythm
