@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ding Dong Merrily on High](https://open.spotify.com/track/0ETXxrPmqmWNuxpuHRqWfb) by Holborns
+🎧 **Last played:** [Dancing into Christmas](https://open.spotify.com/track/2HRk2NalXh1j4AaNPFsKRo) by Goblin Quartet
 <!-- music:end -->
 
 #### My commit rhythm
