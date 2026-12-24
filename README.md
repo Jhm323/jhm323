@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Happy Christmas, Little Friend](https://open.spotify.com/track/4k9rdBjThAkWE6dkGRT3a2) by Smoke & Mirrors Trio
+🎧 **Last played:** [Happy Holidays](https://open.spotify.com/track/4MbiA7FcHLv7Ag65FD1S0K) by Trilune
 <!-- music:end -->
 
 #### My commit rhythm
