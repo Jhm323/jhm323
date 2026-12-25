@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Govinda Narayana](https://open.spotify.com/track/6j6zKRhDE1UC2VOAdXYa18) by Vasudev, Radha Kumari
+🎧 **Now playing:** [Ma Durga](https://open.spotify.com/track/7sZgdFxNHanYWP1Gom0UEl) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
