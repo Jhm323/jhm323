@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Christmas Serenade](https://open.spotify.com/track/4Jd9637OEC5AtH3JEXqS16) by Eternal Time Trio
+🎧 **Last played:** [Winter Wonderland](https://open.spotify.com/track/4VmA5KpWZO0UVcagpcoUde) by Meadow Park
 <!-- music:end -->
 
 #### My commit rhythm
