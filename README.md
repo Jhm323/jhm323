@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Hanuman Mantra](https://open.spotify.com/track/759GjnimAvg4aFmj047SY1) by MC YOGI
+🎧 **Last played:** [Govinda Narayana](https://open.spotify.com/track/6j6zKRhDE1UC2VOAdXYa18) by Vasudev, Radha Kumari
 <!-- music:end -->
 
 #### My commit rhythm
