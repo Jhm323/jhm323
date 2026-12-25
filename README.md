@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Baba Hanuman](https://open.spotify.com/track/468YB4iLb2YJyncuHGJ62i) by Krishna Das
+🎧 **Now playing:** [Krishna Kali](https://open.spotify.com/track/5TyNG8TSLc2bv7SB03Ip6h) by Bhagavan Das, Kali Dharma
 <!-- music:end -->
 
 #### My commit rhythm
