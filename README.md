@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Ma Durga](https://open.spotify.com/track/7sZgdFxNHanYWP1Gom0UEl) by Krishna Das
+🎧 **Now playing:** [Ring Song / Jaya Siya Ram](https://open.spotify.com/track/4PiHVLCOdlnHy4lTIvSBkJ) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
