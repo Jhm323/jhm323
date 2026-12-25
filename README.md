@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Winter Wonderland](https://open.spotify.com/track/4VmA5KpWZO0UVcagpcoUde) by Meadow Park
+🎧 **Now playing:** [Ma Durga](https://open.spotify.com/track/7sZgdFxNHanYWP1Gom0UEl) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
