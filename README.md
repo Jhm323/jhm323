@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Ma Durga](https://open.spotify.com/track/7sZgdFxNHanYWP1Gom0UEl) by Krishna Das
+🎧 **Last played:** [Listen To A Chant](https://open.spotify.com/track/2GOtcz0zPACJyNs6xT12op) by Norris Walker Trio
 <!-- music:end -->
 
 #### My commit rhythm
