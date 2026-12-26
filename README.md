@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Listen To A Chant](https://open.spotify.com/track/2GOtcz0zPACJyNs6xT12op) by Norris Walker Trio
+🎧 **Last played:** [The Christmas Tarte](https://open.spotify.com/track/6ze4VRALFSEHhXzSPBpYYh) by Dean St. Trio
 <!-- music:end -->
 
 #### My commit rhythm
