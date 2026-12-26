@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Broken chair](https://open.spotify.com/track/7tkVtE5Tf2vM2W4oZD0hqd) by Rachel Chinouriri
+🎧 **Last played:** [Broken chair](https://open.spotify.com/track/7tkVtE5Tf2vM2W4oZD0hqd) by Rachel Chinouriri
 <!-- music:end -->
 
 #### My commit rhythm
