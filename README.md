@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Are You Happy Now?](https://open.spotify.com/track/5B7XIcS5T76NJZFOHX30Io) by Michelle Branch
+🎧 **Now playing:** [7](https://open.spotify.com/track/7ntO2GqG4NcID6snH3sZNw) by Prince
 <!-- music:end -->
 
 #### My commit rhythm
