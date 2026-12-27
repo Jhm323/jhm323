@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [JOY \(Unspeakable\) \(feat. Pharrell Williams\)](https://open.spotify.com/track/7cg5YxLOssunPw1hI1DUm4) by Voices of Fire, Pharrell Williams
+🎧 **Now playing:** [Hope \(LOCK-IN\)](https://open.spotify.com/track/5QlybxePP7cQ7dqBrrpPPC) by Fat Freddy's Drop, Lisa Tomlins
 <!-- music:end -->
 
 #### My commit rhythm
