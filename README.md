@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Joy.](https://open.spotify.com/track/5CKbUv7zkOdf8X2602qgei) by RAYE, Amma, Absolutely
+🎧 **Last played:** [Joy.](https://open.spotify.com/track/5CKbUv7zkOdf8X2602qgei) by RAYE, Amma, Absolutely
 <!-- music:end -->
 
 #### My commit rhythm
