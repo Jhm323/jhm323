@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [7](https://open.spotify.com/track/7ntO2GqG4NcID6snH3sZNw) by Prince
+🎧 **Last played:** [The Story](https://open.spotify.com/track/0EKBV6GybPtALXUgWqWrym) by Brandi Carlile
 <!-- music:end -->
 
 #### My commit rhythm
