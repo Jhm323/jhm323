@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Can't Take My Eyes Off of You - \(I Love You Baby\)](https://open.spotify.com/track/2GFExyKXf9383tSRSrEHEt) by Ms. Lauryn Hill
+🎧 **Last played:** [Waterfalls](https://open.spotify.com/track/6qspW4YKycviDFjHBOaqUY) by TLC
 <!-- music:end -->
 
 #### My commit rhythm
