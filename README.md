@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [A Joyful Man](https://open.spotify.com/track/5HK3e1u6yakfD14hi7fYlH) by Mayestra
+🎧 **Now playing:** [JOY \(Unspeakable\) \(feat. Pharrell Williams\)](https://open.spotify.com/track/7cg5YxLOssunPw1hI1DUm4) by Voices of Fire, Pharrell Williams
 <!-- music:end -->
 
 #### My commit rhythm
