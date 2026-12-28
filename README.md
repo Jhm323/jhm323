@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Norwegian Wood](https://open.spotify.com/track/6JvbHl9vuuLiSWuw8E7y9j) by Jacob Collier
+🎧 **Last played:** [Jaybird](https://open.spotify.com/track/2zv6rwVJdNQGKgyaYPaPBy) by Charlie Parr
 <!-- music:end -->
 
 #### My commit rhythm
