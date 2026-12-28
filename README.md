@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Spitting Off the Edge of the World - Lush Version](https://open.spotify.com/track/2E69siDC6P2Rb2Cu3aITA3) by Yeah Yeah Yeahs, Perfume Genius
+🎧 **Last played:** [Norwegian Wood](https://open.spotify.com/track/6JvbHl9vuuLiSWuw8E7y9j) by Jacob Collier
 <!-- music:end -->
 
 #### My commit rhythm
