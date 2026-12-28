@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Jah Work](https://open.spotify.com/track/0zWwD8Kr7NAhkVGaGDKpqs) by Ben Harper
+🎧 **Now playing:** [Tiny Dancer](https://open.spotify.com/track/2TVxnKdb3tqe1nhQWwwZCO) by Elton John
 <!-- music:end -->
 
 #### My commit rhythm
