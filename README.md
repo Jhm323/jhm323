@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Durga Pahimam](https://open.spotify.com/track/65HhHMcmOVjbdivc7mlEu3) by Jai Uttal
+🎧 **Last played:** [Durga Pahimam](https://open.spotify.com/track/65HhHMcmOVjbdivc7mlEu3) by Jai Uttal
 <!-- music:end -->
 
 #### My commit rhythm
