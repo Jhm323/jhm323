@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Jaybird](https://open.spotify.com/track/2zv6rwVJdNQGKgyaYPaPBy) by Charlie Parr
+🎧 **Now playing:** [Kashi Vishwanath Gange](https://open.spotify.com/track/6OVfXhkJPVxAKC93soVRa7) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
