@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [GLORY](https://open.spotify.com/track/3Mme4W11WCnIgcHxSJ6wra) by FACESOUL
+🎧 **Last played:** [Never Gonna Be Alone \(HONNE Remix\)](https://open.spotify.com/track/3z9rfhgooezVTMBrRvNz0l) by Jacob Collier, John Mayer, Lizzy McAlpine, HONNE
 <!-- music:end -->
 
 #### My commit rhythm
