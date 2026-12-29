@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Human Nature](https://open.spotify.com/track/1WMpT9y90Vc3YV2gO0CRRH) by Beautiful Chorus
+🎧 **Last played:** [LOVESOUL](https://open.spotify.com/track/55SpV2nY1x1DNfFyNW29mc) by FACESOUL
 <!-- music:end -->
 
 #### My commit rhythm
