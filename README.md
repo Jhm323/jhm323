@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Never Gonna Be Alone \(HONNE Remix\)](https://open.spotify.com/track/3z9rfhgooezVTMBrRvNz0l) by Jacob Collier, John Mayer, Lizzy McAlpine, HONNE
+🎧 **Now playing:** [Human Nature](https://open.spotify.com/track/1WMpT9y90Vc3YV2gO0CRRH) by Beautiful Chorus
 <!-- music:end -->
 
 #### My commit rhythm
