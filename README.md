@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Time Flies](https://open.spotify.com/track/4VqwQcnF38otkImhLZGZBG) by Shakey Graves
+🎧 **Now playing:** [The Age of Worry - Live at Electric Lady](https://open.spotify.com/track/66OrNUst0atPTFTVeJsBOI) by Yebba
 <!-- music:end -->
 
 #### My commit rhythm
