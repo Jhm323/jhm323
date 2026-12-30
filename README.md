@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Om Namo Bhagavate Vasudevaya](https://open.spotify.com/track/3SKEsZwjbeU6AhzSCNkYcm) by Krishna Das
+🎧 **Now playing:** [Time Flies](https://open.spotify.com/track/4VqwQcnF38otkImhLZGZBG) by Shakey Graves
 <!-- music:end -->
 
 #### My commit rhythm
