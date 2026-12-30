@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Time Flies](https://open.spotify.com/track/4VqwQcnF38otkImhLZGZBG) by Shakey Graves
+🎧 **Last played:** [Weak In Your Light](https://open.spotify.com/track/4odb2UIgc0u22MNV7p4iQq) by Nation of Language
 <!-- music:end -->
 
 #### My commit rhythm
