@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [The Age of Worry - Live at Electric Lady](https://open.spotify.com/track/66OrNUst0atPTFTVeJsBOI) by Yebba
+🎧 **Last played:** [Loved by You](https://open.spotify.com/track/5bYOsPMgWyQc94vtLz92ZH) by KIRBY
 <!-- music:end -->
 
 #### My commit rhythm
