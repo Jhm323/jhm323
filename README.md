@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Open](https://open.spotify.com/track/3JsA2sWDNR9oQogGAzqqtH) by Rhye
+🎧 **Last played:** [Right Back to It](https://open.spotify.com/track/17Zzi8qsn8mdm0t0JTGeQo) by Waxahatchee, MJ Lenderman
 <!-- music:end -->
 
 #### My commit rhythm
