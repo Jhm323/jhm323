@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Dorothy](https://open.spotify.com/track/2GuIRSthEpYN5MO6PGD7Vx) by Polo & Pan
+🎧 **Last played:** [Doo Wop \(That Thing\)](https://open.spotify.com/track/0uEp9E98JB5awlA084uaIg) by Ms. Lauryn Hill
 <!-- music:end -->
 
 #### My commit rhythm
