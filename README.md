@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Coast](https://open.spotify.com/track/53l8hswqklbWd7XXqDEMtq) by Gone Gone Beyond, Moontricks
+🎧 **Last played:** [Sinnerman - Sofi Tukker Remix](https://open.spotify.com/track/6Au1l0egQFYxbnCZxakoOL) by Nina Simone, SOFI TUKKER
 <!-- music:end -->
 
 #### My commit rhythm
