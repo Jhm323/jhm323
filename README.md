@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Gild the Lily](https://open.spotify.com/track/181YsWsKwhTmoHYZ4xtiuZ) by Billy Strings
+🎧 **Last played:** [Coast](https://open.spotify.com/track/53l8hswqklbWd7XXqDEMtq) by Gone Gone Beyond, Moontricks
 <!-- music:end -->
 
 #### My commit rhythm
