@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [My Sweet Lord](https://open.spotify.com/track/0gVCFdvavY7YRsIpssaxaz) by Damian Marley
+🎧 **Now playing:** [Diles](https://open.spotify.com/track/6C1RD7YQVvt3YQj0CmuTeu) by Bad Bunny, Ozuna, Farruko, Arcángel, Ñengo Flow, DJ Luian, Mambo Kingz
 <!-- music:end -->
 
 #### My commit rhythm
