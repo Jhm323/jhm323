@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Viajando Por El Mundo](https://open.spotify.com/track/4w6Wpq1KWk485krowaqUIV) by KAROL G, Manu Chao
+🎧 **Last played:** [Open](https://open.spotify.com/track/3JsA2sWDNR9oQogGAzqqtH) by Rhye
 <!-- music:end -->
 
 #### My commit rhythm
