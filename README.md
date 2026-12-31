@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [BAILE INoLVIDABLE](https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2) by Bad Bunny
+🎧 **Now playing:** [Gild the Lily](https://open.spotify.com/track/181YsWsKwhTmoHYZ4xtiuZ) by Billy Strings
 <!-- music:end -->
 
 #### My commit rhythm
