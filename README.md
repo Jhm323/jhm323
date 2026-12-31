@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Doo Wop \(That Thing\)](https://open.spotify.com/track/0uEp9E98JB5awlA084uaIg) by Ms. Lauryn Hill
+🎧 **Last played:** [Born Again - Bonus Track](https://open.spotify.com/track/1WwPlmneXG71vStRDHf6m5) by Star Moles
 <!-- music:end -->
 
 #### My commit rhythm
