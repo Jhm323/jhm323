@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Crowded Table](https://open.spotify.com/track/5HuaHij4kVpfEVv93MYCeW) by The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires
+🎧 **Last played:** [My Sweet Lord](https://open.spotify.com/track/0gVCFdvavY7YRsIpssaxaz) by Damian Marley
 <!-- music:end -->
 
 #### My commit rhythm
