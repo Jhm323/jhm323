@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Born Again - Bonus Track](https://open.spotify.com/track/1WwPlmneXG71vStRDHf6m5) by Star Moles
+🎧 **Last played:** [Crowded Table](https://open.spotify.com/track/5HuaHij4kVpfEVv93MYCeW) by The Highwomen, Brandi Carlile, Natalie Hemby, Maren Morris, Amanda Shires
 <!-- music:end -->
 
 #### My commit rhythm
