@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [BAILE INoLVIDABLE](https://open.spotify.com/track/2lTm559tuIvatlT1u0JYG2) by Bad Bunny
+🎧 **Now playing:** [Bernie's Chalisa](https://open.spotify.com/track/6dr3eFiOUacmpqVeC8BvQg) by Krishna Das
 <!-- music:end -->
 
 #### My commit rhythm
