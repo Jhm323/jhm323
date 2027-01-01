@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Little Things Mean A Lot](https://open.spotify.com/track/221XgJXCVkZ1ERPyfO3OlO) by Bettye Swann
+🎧 **Now playing:** [BEAUTIFUL HUMAN](https://open.spotify.com/track/1hWtrV1sSZtS4rviZlZfDN) by FACESOUL
 <!-- music:end -->
 
 #### My commit rhythm
