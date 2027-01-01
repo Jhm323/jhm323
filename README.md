@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Remember Me If I Forget](https://open.spotify.com/track/6y9D6BuBfRQZDiLZuPg8ux) by Charlie Parr
+🎧 **Last played:** [I'm On Fire](https://open.spotify.com/track/7MmWhuAjaisgimANoL6E1Z) by Town Mountain
 <!-- music:end -->
 
 #### My commit rhythm
