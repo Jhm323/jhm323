@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Lust For Life](https://open.spotify.com/track/21YxK0klhpfLW8budkJaMF) by Iggy Pop
+🎧 **Last played:** [Lust For Life](https://open.spotify.com/track/21YxK0klhpfLW8budkJaMF) by Iggy Pop
 <!-- music:end -->
 
 #### My commit rhythm
