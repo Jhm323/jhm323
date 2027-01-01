@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Last played:** [Jai Sita Ram](https://open.spotify.com/track/6eEw4QH5IaGAZbVJHOhjQw) by MC YOGI
+🎧 **Now playing:** [2young](https://open.spotify.com/track/1JGwBWiSPVfTTpP5N5frel) by Stop Light Observations
 <!-- music:end -->
 
 #### My commit rhythm
