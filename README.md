@@ -12,7 +12,7 @@ Full-stack engineer in Charlotte, NC. I've spent 5+ years in tech, first designi
 <!-- building:end -->
 
 <!-- music:start -->
-🎧 **Now playing:** [Diles](https://open.spotify.com/track/6C1RD7YQVvt3YQj0CmuTeu) by Bad Bunny, Ozuna, Farruko, Arcángel, Ñengo Flow, DJ Luian, Mambo Kingz
+🎧 **Last played:** [Diles](https://open.spotify.com/track/6C1RD7YQVvt3YQj0CmuTeu) by Bad Bunny, Ozuna, Farruko, Arcángel, Ñengo Flow, DJ Luian, Mambo Kingz
 <!-- music:end -->
 
 #### My commit rhythm
